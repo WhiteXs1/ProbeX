@@ -1,0 +1,9 @@
+# ProbeX v2.0 — CTF Web Exploitation Platform
+# Install: pip install -r requirements.txt
+
+PyQt6>=6.6,<7
+requests>=2.31,<3
+beautifulsoup4>=4.12,<5
+paramiko>=3.0,<5
+rich>=13.7,<15
+pyfiglet>=1.0,<2
