@@ -1,0 +1,40 @@
+{
+  "target": "http://httpbin.org",
+  "scan_status": "COMPLETED (budget exhausted)",
+  "timestamp": "2026-11-16T14:35:22.086714",
+  "requests_used": 5,
+  "endpoints_found": [
+    "http://httpbin.org",
+    "http://httpbin.org/forms/post",
+    "http://httpbin.org/headers?show_env=1",
+    "http://httpbin.org/post"
+  ],
+  "findings": [],
+  "risk_summary": {
+    "risk_level": "SAFE",
+    "risk_score": 0,
+    "severity_breakdown": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "info": 0
+    },
+    "thresholds": {
+      "critical": 30,
+      "high": 15,
+      "medium": 6,
+      "low": 1,
+      "safe": 0
+    },
+    "weights": {
+      "critical": 10,
+      "high": 6,
+      "medium": 3,
+      "low": 1,
+      "info": 0
+    }
+  },
+  "technologies": [],
+  "extra": {}
+}

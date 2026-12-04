@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed-dim":"#afd505","surface-variant":"#343531","inverse-surface":"#e4e2dd","on-secondary-fixed-variant":"#92011a","surface-container":"#1f201d","outline-variant":"#454934","error":"#ffb4ab","secondary":"#ffb3b0","on-error":"#690005","on-tertiary":"#432c00","on-primary-fixed":"#171e00","secondary-container":"#92011a","on-error-container":"#ffdad6","on-primary-fixed-variant":"#3d4c00","primary-fixed":"#caf233","inverse-on-surface":"#30312d","on-tertiary-fixed-variant":"#604100","surface-container-high":"#2a2a27","tertiary":"#fffcff","tertiary-fixed-dim":"#ffba3e","on-secondary-fixed":"#410006","surface-container-low":"#1b1c19","surface":"#131411","surface-dim":"#131411","on-primary":"#293500","secondary-fixed":"#ffdad8","on-tertiary-fixed":"#281900","secondary-fixed-dim":"#ffb3b0","on-surface-variant":"#c5c9ae","surface-tint":"#afd505","on-tertiary-container":"#855b00","inverse-primary":"#526600","on-primary-container":"#566b00","on-secondary-container":"#ff9996","on-surface":"#e4e2dd","tertiary-fixed":"#ffdeae","primary-container":"#c8f031","on-secondary":"#68000f","surface-bright":"#393936","background":"#131411","surface-container-lowest":"#0e0f0c","surface-container-highest":"#343531","outline":"#8f937a","primary":"#fdffe8","tertiary-container":"#ffdba7"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","margin":"1rem","space-xl":"1.5rem","margin-desktop":"2rem","space-md":"0.75rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","space-lg":"1rem"},"fontFamily":{"mono-lg":["JetBrains Mono"],"body-lg":["Geist"],"mono-md":["JetBrains Mono"],"mono-sm":["JetBrains Mono"],"body-sm":["Geist"],"body-md":["Geist"],"headline-xl-mobile":["Geist"],"headline-md":["Geist"],"label-caps":["JetBrains Mono"],"headline-xl":["Geist"],"headline-lg":["Geist"]},"fontSize":{"mono-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["15px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"mono-md":["12px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"mono-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"500"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-[72px] bg-surface-container-low border-r border-outline-variant/30 z-50 flex flex-col items-center justify-between py-space-md select-none"><div class="w-full flex flex-col items-center"><div class="w-full flex flex-col items-center pb-space-lg mb-space-sm border-b border-outline-variant/20"><img alt="ProbeX Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBWw4n6tB3ZVuNKbO3fsFePVXlMVeCniOGOtZ0ygJG2Y_cMGEp7vXQXpj2sNxeadBrL9FqSFoh03oXKB2v1eObVMHo9MV3NkKwwXsCknGD065XilRSU_vHq3dn2V2i1JxBazUeh27OlC5B2hDdROgDAkQHijfZsoMSswI1s7rfHC2enGqhgapazlexdFcjjxBDfGEdLj0Bk4nc_-bAMIMwTB4TrAQ8Te9GVWA"/><span class="font-label-caps text-label-caps tracking-widest text-primary-fixed mt-1">PROBEX</span></div><nav class="w-full flex flex-col space-y-space-xs" data-active-classes="text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60"><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="pemindai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">radar</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pemindai</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="analisis-ai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">terminal</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Analisis AI</span></a><a aria-current="page" class="w-full flex flex-col items-center justify-center py-space-sm transition-colors group text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60" data-path="pengaturan-api" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">tune</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pengaturan</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="monitor-poisoning" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">security_update_warning</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Monitor</span></a></nav></div><div class="w-full flex flex-col items-center pt-space-sm border-t border-outline-variant/20"><button class="w-10 h-10 flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors rounded-DEFAULT mb-space-xs" title="Terminal Konsol"><span class="material-symbols-outlined text-[18px]">code</span></button><div class="font-mono-sm text-mono-sm text-outline-variant">v1.4</div></div></aside><div class="pl-[72px] min-h-screen flex flex-col"><header class="fixed top-0 left-[72px] right-0 h-14 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 flex items-center justify-between px-gutter-desktop"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm text-outline"><span class="text-on-surface-variant">PROBEX</span><span class="text-outline-variant">/</span><span class="text-primary font-medium tracking-tight uppercase">INSTRUMEN INSPEKSI</span></div></div><div class="flex items-center space-x-space-lg"><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/40 rounded-DEFAULT"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-mono-sm text-mono-sm text-on-surface uppercase">Target: Siap</span></div><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/30 rounded-DEFAULT font-mono-sm text-mono-sm"><span class="text-outline">RTT:</span><span class="text-primary-fixed">24ms</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface-container-lowest w-full px-gutter-desktop py-gutter"><div class="flex flex-col w-full">
+<div class="max-w-[1180px] w-full mx-auto space-y-space-xl">
+<!-- Title & System Breadcrumb Header -->
+<div class="flex flex-col space-y-space-xs pb-space-sm">
+<div class="flex items-center space-x-space-xs font-label-caps text-label-caps text-outline uppercase tracking-wider">
+<span class="text-on-surface-variant">Konfigurasi Mesin</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary-fixed">Kredensial AI</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Pengaturan API Penyedia AI</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">
+        Hubungkan endpoint model bahasa eksternal untuk analisis temuan kerentanan, simulasi vektor eksploitasi, dan verifikasi patch kode secara otomatis langsung dari peramban Anda.
+      </p>
+</div>
+<!-- 2-Column Technical Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- Primary Configuration Column (8 Cols / Max ~660px) -->
+<div class="lg:col-span-8 space-y-space-lg">
+<!-- Form Container -->
+<div class="bg-surface-container-low p-space-xl rounded-DEFAULT relative">
+<!-- Corner Reticle Motifs -->
+<span class="absolute top-2 left-2 text-outline-variant font-mono-sm select-none">+</span>
+<span class="absolute top-2 right-2 text-outline-variant font-mono-sm select-none">+</span>
+<form class="space-y-space-lg" id="api-config-form" onsubmit="event.preventDefault();">
+<!-- Field 1: Base URL -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-caps text-label-caps text-outline uppercase tracking-wider" for="base-url">Base URL Endpoint</label>
+<div class="flex items-center space-x-1.5 px-space-xs py-0.5 bg-surface-container rounded-DEFAULT">
+<span class="inline-block w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="font-mono-sm text-[10px] text-primary-fixed uppercase tracking-wider">ONLINE</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Alamat gateway API yang kompatibel dengan protokol standard OpenAPI / Anthropic SDK.</p>
+<div class="relative flex items-center bg-surface-container-lowest rounded-DEFAULT group focus-within:bg-surface-container">
+<span class="material-symbols-outlined text-outline text-[18px] pl-3 pr-2 select-none">dns</span>
+<input class="w-full bg-transparent text-on-surface font-mono-md text-mono-md py-2 pr-3 focus:outline-none placeholder:text-outline-variant" id="base-url" placeholder="https://api.openai.com/v1" type="text" value="https://api.openai.com/v1"/>
+</div>
+</div>
+<!-- Field 2: API Key -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-caps text-label-caps text-outline uppercase tracking-wider" for="api-key">Kunci API (Secret Key)</label>
+<span class="font-mono-sm text-mono-sm text-outline-variant">Tersandi AES-256</span>
+</div>
+<div class="relative flex items-center bg-surface-container-lowest rounded-DEFAULT group focus-within:bg-surface-container">
+<span class="material-symbols-outlined text-outline text-[18px] pl-3 pr-2 select-none">lock</span>
+<input class="w-full bg-transparent text-on-surface font-mono-md text-mono-md py-2 pr-10 focus:outline-none placeholder:text-outline-variant tracking-wider" id="api-key" placeholder="sk-..." type="password" value="sk-proj-94kLms0a48vBnX11xPq889zLoP24190mN4f9A"/>
+<button class="absolute right-2.5 p-1 text-outline hover:text-on-surface transition-colors" id="toggle-key-visibility" title="Tampilkan / Sembunyikan Kunci" type="button">
+<span class="material-symbols-outlined text-[18px]" id="eye-icon">visibility</span>
+</button>
+</div>
+<div class="flex items-start space-x-1.5 pt-0.5">
+<span class="material-symbols-outlined text-primary-fixed text-[14px] mt-0.5 select-none">shield_lock</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant leading-relaxed">
+                  Disimpan secara lokal di peramban ini (<code class="text-primary-fixed bg-surface-container px-1 py-0.5 rounded-DEFAULT">localStorage</code> terenkripsi). Tidak pernah dikirim ke server backend ProbeX.
+                </span>
+</div>
+</div>
+<!-- Field 3: Model Name -->
+<div class="space-y-space-xs">
+<label class="font-label-caps text-label-caps text-outline uppercase tracking-wider" for="model-identifier">Model Identitas</label>
+<div class="relative bg-surface-container-lowest rounded-DEFAULT group focus-within:bg-surface-container">
+<select class="w-full bg-transparent text-on-surface font-mono-md text-mono-md py-2 px-3 appearance-none focus:outline-none cursor-pointer" id="model-identifier">
+<option class="bg-surface-container-low text-on-surface" value="gpt-4o-2024-08-06">gpt-4o-2024-08-06 (Direkomendasikan)</option>
+<option class="bg-surface-container-low text-on-surface" value="claude-3-5-sonnet-20240620">claude-3-5-sonnet-20240620 (Presisi Kode Tertinggi)</option>
+<option class="bg-surface-container-low text-on-surface" value="deepseek-coder-v2-instruct">deepseek-coder-v2-instruct (Khusus Eksploitasi)</option>
+<option class="bg-surface-container-low text-on-surface" value="mistral-large-2407">mistral-large-2407 (Eropa / Rendah Latensi)</option>
+<option class="bg-surface-container-low text-on-surface" value="custom">-- Spesifikasikan Model Manual --</option>
+</select>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-outline">
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Field 4: Advanced Parameters Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md pt-space-xs">
+<div class="space-y-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-outline uppercase tracking-wider" for="param-timeout">Timeout Permintaan</label>
+<span class="font-mono-sm text-mono-sm text-outline-variant">Rentang 5 - 120s</span>
+</div>
+<div class="flex items-center bg-surface-container-lowest rounded-DEFAULT focus-within:bg-surface-container px-3">
+<input class="w-full bg-transparent text-on-surface font-mono-md text-mono-md py-2 focus:outline-none" id="param-timeout" max="120" min="5" type="number" value="30"/>
+<span class="font-mono-sm text-mono-sm text-outline-variant pl-2">DETIK</span>
+</div>
+</div>
+<div class="space-y-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-outline uppercase tracking-wider" for="param-temperature">Temperature</label>
+<span class="font-mono-sm text-mono-sm text-outline-variant">Konsistensi Kode</span>
+</div>
+<div class="flex items-center bg-surface-container-lowest rounded-DEFAULT focus-within:bg-surface-container px-3">
+<input class="w-full bg-transparent text-on-surface font-mono-md text-mono-md py-2 focus:outline-none" id="param-temperature" max="1.0" min="0" step="0.05" type="number" value="0.20"/>
+<span class="font-mono-sm text-mono-sm text-outline-variant pl-2">SKALA</span>
+</div>
+</div>
+</div>
+<!-- Form Action Triggers -->
+<div class="pt-space-md flex flex-wrap items-center gap-space-md">
+<button class="bg-primary-container hover:bg-primary-fixed-dim text-on-primary font-mono-md text-mono-md font-semibold uppercase px-space-xl py-2 rounded-DEFAULT transition-colors flex items-center space-x-1.5 shadow-sm active:translate-y-px" id="btn-save" type="button">
+<span class="material-symbols-outlined text-[18px]">save</span>
+<span>Simpan Konfigurasi</span>
+</button>
+<button class="bg-surface-container hover:bg-surface-bright text-on-surface font-mono-md text-mono-md uppercase px-space-lg py-2 rounded-DEFAULT transition-colors flex items-center space-x-2" id="btn-test" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary-fixed" id="test-icon">network_ping</span>
+<span id="test-btn-text">Uji Koneksi API</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Connection Test Result Area: State Demonstration Display -->
+<div class="space-y-space-sm">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Diagnostik Respon Gateway</span>
+<div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm">
+<button class="text-primary-fixed underline hover:text-primary transition-colors text-[11px]" id="show-state-success">Simulasi Sukses</button>
+<span class="text-outline-variant">·</span>
+<button class="text-error underline hover:text-on-error-container transition-colors text-[11px]" id="show-state-error">Simulasi Gagal</button>
+<span class="text-outline-variant">·</span>
+<button class="text-outline underline hover:text-on-surface transition-colors text-[11px]" id="show-state-idle">Reset</button>
+</div>
+</div>
+<!-- Dynamic Output Card -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT space-y-space-sm font-mono-sm text-mono-sm transition-all" id="diagnostic-display">
+<!-- State 1: Active / Success State (Default View) -->
+<div class="flex flex-col space-y-space-xs" id="status-success">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="text-on-surface font-semibold">TERHUBUNG: HTTP 200 OK</span>
+</div>
+<span class="text-outline-variant font-mono-sm">24ms handshake</span>
+</div>
+<div class="pl-4 text-on-surface-variant flex flex-wrap gap-x-4 gap-y-1">
+<span>Latensi: <strong class="text-primary-fixed font-normal">142ms</strong></span>
+<span>Alokasi: <strong class="text-on-surface font-normal">Kuota Aktif</strong></span>
+<span>Protokol: <strong class="text-on-surface font-normal">TLS 1.3 / HTTP/2</strong></span>
+<span>Model Handshake: <strong class="text-primary-fixed font-normal">gpt-4o-2024-08-06 Valid</strong></span>
+</div>
+</div>
+<!-- State 2: Error State (Hidden by Default) -->
+<div class="hidden flex flex-col space-y-space-xs" id="status-error">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="inline-block w-2 h-2 rounded-full bg-error"></span>
+<span class="text-error font-semibold">GAGAL: HTTP 401 UNAUTHORIZED</span>
+</div>
+<span class="text-outline-variant font-mono-sm">188ms</span>
+</div>
+<div class="pl-4 text-secondary-fixed-dim">
+<span>Payload Respon: <code class="bg-surface-container px-1 py-0.5 text-error">{"error": {"message": "Incorrect API key provided or token revoked.", "type": "invalid_request_error"}}</code></span>
+</div>
+</div>
+<!-- State 3: Idle State (Hidden by Default) -->
+<div class="hidden flex items-center space-x-2 text-outline" id="status-idle">
+<span class="inline-block w-2 h-2 rounded-full bg-outline-variant"></span>
+<span>Menunggu inisialisasi pengujian koneksi ke penyedia target...</span>
+</div>
+</div>
+</div>
+<!-- Zero-Telemetry Architectural Note Card -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT flex items-start space-x-space-md">
+<div class="p-2 bg-surface-container rounded-DEFAULT text-outline">
+<span class="material-symbols-outlined text-[22px]">security</span>
+</div>
+<div class="space-y-space-xs">
+<h2 class="font-mono-lg text-mono-lg text-on-surface font-medium uppercase tracking-tight">Arsitektur Zero-Telemetry</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Kunci otentikasi API Anda tidak pernah disimpan di server kami, tidak pernah dicatat dalam log aplikasi manapun, dan hanya dipanggil langsung secara *peer-to-peer* (klien ke penyedia) melalui antarmuka web peramban ini.
+            </p>
+<div class="pt-1 flex items-center space-x-space-md font-mono-sm text-mono-sm text-outline">
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed">verified_user</span>
+<span>Isolasi Kredensial P2P</span>
+</span>
+<span class="flex items-center space-x-1">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed">memory</span>
+<span>Zero Server Logging</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Providers Directory & Telemetry (4 Cols / ~360px) -->
+<div class="lg:col-span-4 space-y-space-lg">
+<!-- Supported Providers Matrix -->
+<div class="bg-surface-container-low p-space-lg rounded-DEFAULT space-y-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Matriks Penyedia &amp; Status</span>
+<span class="font-mono-sm text-mono-sm text-primary-fixed">3/4 Siap</span>
+</div>
+<!-- Provider 1 -->
+<div class="p-space-sm bg-surface-container rounded-DEFAULT space-y-space-xs hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-mono-md text-mono-md text-on-surface font-medium">OpenAI</span>
+<span class="px-1.5 py-0.2 bg-primary-container/20 text-primary-fixed font-mono-sm text-[10px] rounded-DEFAULT">AKTIF</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-primary-fixed">142ms</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPT-4o (Omni) · Model penalaran standar untuk general triage temuan.</p>
+</div>
+<!-- Provider 2 -->
+<div class="p-space-sm bg-surface-container rounded-DEFAULT space-y-space-xs hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-mono-md text-mono-md text-on-surface font-medium">Anthropic</span>
+<span class="px-1.5 py-0.2 bg-surface-variant text-on-surface-variant font-mono-sm text-[10px] rounded-DEFAULT">SIAP</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">198ms</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Claude 3.5 Sonnet · Direkomendasikan untuk pembuatan mitigasi &amp; patch diff.</p>
+</div>
+<!-- Provider 3 -->
+<div class="p-space-sm bg-surface-container rounded-DEFAULT space-y-space-xs hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-mono-md text-mono-md text-on-surface font-medium">DeepSeek AI</span>
+<span class="px-1.5 py-0.2 bg-surface-variant text-on-surface-variant font-mono-sm text-[10px] rounded-DEFAULT">SIAP</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">210ms</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Coder V2 · Analisis alur data AST dan validasi injeksi deserialisasi.</p>
+</div>
+<!-- Provider 4: Localhost -->
+<div class="p-space-sm bg-surface-container rounded-DEFAULT space-y-space-xs hover:bg-surface-container-high transition-colors">
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="font-mono-md text-mono-md text-on-surface font-medium">Ollama / vLLM</span>
+<span class="px-1.5 py-0.2 bg-surface-container-highest text-outline font-mono-sm text-[10px] rounded-DEFAULT">OFFLINE</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-outline-variant">--</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Private Host · Mode kedap udara (Air-gapped security analysis).</p>
+</div>
+<!-- Fast Shortcut Action -->
+<div class="pt-space-xs">
+<button class="w-full text-left font-mono-sm text-mono-sm bg-surface-container hover:bg-surface-container-high text-on-surface px-space-sm py-2 rounded-DEFAULT transition-colors flex items-center justify-between" id="set-localhost-btn" type="button">
+<span class="text-primary-fixed truncate">Gunakan Endpoint Lokal: http://localhost:11434/v1</span>
+<span class="material-symbols-outlined text-[16px] text-outline ml-1">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Token Usage & Budget Telemetry Meter -->
+<div class="bg-surface-container-low p-space-lg rounded-DEFAULT space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Telemetri Token Hari Ini</span>
+<span class="font-mono-sm text-mono-sm text-on-surface font-medium">64.200 / 200.000</span>
+</div>
+<!-- Technical Meter Bar -->
+<div class="space-y-space-xs">
+<div class="w-full h-2 bg-surface-container rounded-DEFAULT overflow-hidden flex">
+<div class="bg-primary-container h-full w-[32.1%] transition-all"></div>
+<div class="bg-surface-variant h-full w-[15%]"></div>
+</div>
+<div class="flex justify-between items-center font-mono-sm text-mono-sm text-outline">
+<span>Konsumsi: 32.1%</span>
+<span class="text-primary-fixed">Estimasi: ~$0.18</span>
+</div>
+</div>
+<!-- Breakdown Sub-metrics -->
+<div class="pt-space-xs space-y-space-xs font-mono-sm text-mono-sm text-on-surface-variant">
+<div class="flex justify-between py-1 bg-surface-container/40 px-2 rounded-DEFAULT">
+<span class="text-outline">Prompt Tokens:</span>
+<span class="text-on-surface">51.480 (80.2%)</span>
+</div>
+<div class="flex justify-between py-1 bg-surface-container/40 px-2 rounded-DEFAULT">
+<span class="text-outline">Completion:</span>
+<span class="text-on-surface">12.720 (19.8%)</span>
+</div>
+<div class="flex justify-between py-1 bg-surface-container/40 px-2 rounded-DEFAULT">
+<span class="text-outline">Batas Harian:</span>
+<span class="text-outline-variant">Auto-throttle pada 90%</span>
+</div>
+</div>
+<!-- Notification Toast Hook Container -->
+<div class="hidden p-space-sm bg-surface-container border-l-2 border-primary-container rounded-DEFAULT font-mono-sm text-mono-sm text-primary-fixed flex items-center space-x-2" id="save-toast">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Konfigurasi disimpan ke memori browser.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Client-side micro-interactions for API credentials manager
+  (function initApiConfig() {
+    const keyInput = document.getElementById('api-key');
+    const toggleBtn = document.getElementById('toggle-key-visibility');
+    const eyeIcon = document.getElementById('eye-icon');
+    const btnTest = document.getElementById('btn-test');
+    const testIcon = document.getElementById('test-icon');
+    const testText = document.getElementById('test-btn-text');
+    const btnSave = document.getElementById('btn-save');
+    const saveToast = document.getElementById('save-toast');
+    const baseUrlInput = document.getElementById('base-url');
+    const localhostBtn = document.getElementById('set-localhost-btn');
+
+    // State Display elements
+    const statusSuccess = document.getElementById('status-success');
+    const statusError = document.getElementById('status-error');
+    const statusIdle = document.getElementById('status-idle');
+    const showSuccessBtn = document.getElementById('show-state-success');
+    const showErrorBtn = document.getElementById('show-state-error');
+    const showIdleBtn = document.getElementById('show-state-idle');
+
+    // Toggle Secret Key Visibility
+    if (toggleBtn && keyInput) {
+      toggleBtn.addEventListener('click', () => {
+        const isPassword = keyInput.type === 'password';
+        keyInput.type = isPassword ? 'text' : 'password';
+        eyeIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+      });
+    }
+
+    // Set State Switcher Handlers
+    function setState(active) {
+      statusSuccess.classList.add('hidden');
+      statusError.classList.add('hidden');
+      statusIdle.classList.add('hidden');
+      
+      if (active === 'success') statusSuccess.classList.remove('hidden');
+      if (active === 'error') statusError.classList.remove('hidden');
+      if (active === 'idle') statusIdle.classList.remove('hidden');
+    }
+
+    if (showSuccessBtn) showSuccessBtn.addEventListener('click', () => setState('success'));
+    if (showErrorBtn) showErrorBtn.addEventListener('click', () => setState('error'));
+    if (showIdleBtn) showIdleBtn.addEventListener('click', () => setState('idle'));
+
+    // Test API Connection Action Simulation
+    if (btnTest) {
+      btnTest.addEventListener('click', () => {
+        testIcon.textContent = 'sync';
+        testIcon.classList.add('animate-spin');
+        testText.textContent = 'MENGIRIM PING...';
+        setState('idle');
+
+        setTimeout(() => {
+          testIcon.classList.remove('animate-spin');
+          testIcon.textContent = 'network_ping';
+          testText.textContent = 'UJI KONEKSI API';
+          setState('success');
+        }, 900);
+      });
+    }
+
+    // Save Action Trigger Simulation
+    if (btnSave && saveToast) {
+      btnSave.addEventListener('click', () => {
+        saveToast.classList.remove('hidden');
+        setTimeout(() => {
+          saveToast.classList.add('hidden');
+        }, 3500);
+      });
+    }
+
+    // Localhost Shortcut Helper
+    if (localhostBtn && baseUrlInput) {
+      localhostBtn.addEventListener('click', () => {
+        baseUrlInput.value = 'http://localhost:11434/v1';
+        baseUrlInput.focus();
+      });
+    }
+  })();
+</script></main></div></body></html>

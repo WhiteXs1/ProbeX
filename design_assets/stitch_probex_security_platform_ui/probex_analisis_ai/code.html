@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed-dim":"#afd505","surface-variant":"#343531","inverse-surface":"#e4e2dd","on-secondary-fixed-variant":"#92011a","surface-container":"#1f201d","outline-variant":"#454934","error":"#ffb4ab","secondary":"#ffb3b0","on-error":"#690005","on-tertiary":"#432c00","on-primary-fixed":"#171e00","secondary-container":"#92011a","on-error-container":"#ffdad6","on-primary-fixed-variant":"#3d4c00","primary-fixed":"#caf233","inverse-on-surface":"#30312d","on-tertiary-fixed-variant":"#604100","surface-container-high":"#2a2a27","tertiary":"#fffcff","tertiary-fixed-dim":"#ffba3e","on-secondary-fixed":"#410006","surface-container-low":"#1b1c19","surface":"#131411","surface-dim":"#131411","on-primary":"#293500","secondary-fixed":"#ffdad8","on-tertiary-fixed":"#281900","secondary-fixed-dim":"#ffb3b0","on-surface-variant":"#c5c9ae","surface-tint":"#afd505","on-tertiary-container":"#855b00","inverse-primary":"#526600","on-primary-container":"#566b00","on-secondary-container":"#ff9996","on-surface":"#e4e2dd","tertiary-fixed":"#ffdeae","primary-container":"#c8f031","on-secondary":"#68000f","surface-bright":"#393936","background":"#131411","surface-container-lowest":"#0e0f0c","surface-container-highest":"#343531","outline":"#8f937a","primary":"#fdffe8","tertiary-container":"#ffdba7"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","margin":"1rem","space-xl":"1.5rem","margin-desktop":"2rem","space-md":"0.75rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","space-lg":"1rem"},"fontFamily":{"mono-lg":["JetBrains Mono"],"body-lg":["Geist"],"mono-md":["JetBrains Mono"],"mono-sm":["JetBrains Mono"],"body-sm":["Geist"],"body-md":["Geist"],"headline-xl-mobile":["Geist"],"headline-md":["Geist"],"label-caps":["JetBrains Mono"],"headline-xl":["Geist"],"headline-lg":["Geist"]},"fontSize":{"mono-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["15px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"mono-md":["12px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"mono-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"500"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-[72px] bg-surface-container-low border-r border-outline-variant/30 z-50 flex flex-col items-center justify-between py-space-md select-none"><div class="w-full flex flex-col items-center"><div class="w-full flex flex-col items-center pb-space-lg mb-space-sm border-b border-outline-variant/20"><img alt="ProbeX Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBWw4n6tB3ZVuNKbO3fsFePVXlMVeCniOGOtZ0ygJG2Y_cMGEp7vXQXpj2sNxeadBrL9FqSFoh03oXKB2v1eObVMHo9MV3NkKwwXsCknGD065XilRSU_vHq3dn2V2i1JxBazUeh27OlC5B2hDdROgDAkQHijfZsoMSswI1s7rfHC2enGqhgapazlexdFcjjxBDfGEdLj0Bk4nc_-bAMIMwTB4TrAQ8Te9GVWA"/><span class="font-label-caps text-label-caps tracking-widest text-primary-fixed mt-1">PROBEX</span></div><nav class="w-full flex flex-col space-y-space-xs" data-active-classes="text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60"><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="pemindai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">radar</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pemindai</span></a><a aria-current="page" class="w-full flex flex-col items-center justify-center py-space-sm transition-colors group text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60" data-path="analisis-ai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">terminal</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Analisis AI</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="pengaturan-api" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">tune</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pengaturan</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="monitor-poisoning" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">security_update_warning</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Monitor</span></a></nav></div><div class="w-full flex flex-col items-center pt-space-sm border-t border-outline-variant/20"><button class="w-10 h-10 flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors rounded-DEFAULT mb-space-xs" title="Terminal Konsol"><span class="material-symbols-outlined text-[18px]">code</span></button><div class="font-mono-sm text-mono-sm text-outline-variant">v1.4</div></div></aside><div class="pl-[72px] min-h-screen flex flex-col"><header class="fixed top-0 left-[72px] right-0 h-14 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 flex items-center justify-between px-gutter-desktop"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm text-outline"><span class="text-on-surface-variant">PROBEX</span><span class="text-outline-variant">/</span><span class="text-primary font-medium tracking-tight uppercase">INSTRUMEN INSPEKSI</span></div></div><div class="flex items-center space-x-space-lg"><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/40 rounded-DEFAULT"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-mono-sm text-mono-sm text-on-surface uppercase">Target: Siap</span></div><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/30 rounded-DEFAULT font-mono-sm text-mono-sm"><span class="text-outline">RTT:</span><span class="text-primary-fixed">24ms</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface-container-lowest w-full px-gutter-desktop py-gutter"><div class="flex flex-col w-full text-on-surface">
+<!-- Top Level Context / Breadcrumb Strip -->
+<div class="flex flex-col md:flex-row md:items-center justify-between pb-space-md mb-space-lg gap-space-md border-b border-outline-variant/20">
+<div class="flex items-center space-x-space-md">
+<div class="w-2.5 h-2.5 bg-primary-container"></div>
+<div class="flex items-baseline space-x-space-xs font-mono-sm text-mono-sm">
+<span class="text-on-surface font-semibold tracking-wide">MODUL ANALISIS AI</span>
+<span class="text-outline-variant">::</span>
+<span class="text-outline">ASSISTANT-SECURITY-REMEDIATION</span>
+</div>
+<span class="px-space-xs py-0.5 bg-surface-container font-mono-sm text-mono-sm text-primary-fixed border border-outline-variant/30">
+        LIVE ENGINE: READY
+      </span>
+</div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">TARGET AUDIT:</span>
+<span class="px-space-xs py-0.5 bg-surface-container-high text-primary tracking-tight font-medium">api-core.internal.prod</span>
+<span class="text-outline-variant">|</span>
+<span class="text-outline">HASH:</span>
+<span class="text-on-surface-variant font-mono-sm">8f71c9b2</span>
+</div>
+</div>
+<!-- Main Split Architecture: 35% Left (Findings) / 65% Right (AI Remediation & Patching) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: Daftar Temuan Pemindaian (35% -> lg:col-span-4 / 5 cols) -->
+<div class="lg:col-span-4 flex flex-col bg-surface-container-low border border-outline-variant/30 rounded-DEFAULT relative">
+<!-- Reticle corner accent decoration -->
+<div class="absolute -top-1.5 -left-1.5 font-mono-sm text-outline-variant select-none pointer-events-none text-xs">+</div>
+<div class="absolute -top-1.5 -right-1.5 font-mono-sm text-outline-variant select-none pointer-events-none text-xs">+</div>
+<!-- Header panel -->
+<div class="p-space-md border-b border-outline-variant/20 bg-surface-container/40">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container">format_list_bulleted</span>
+<span class="font-mono-sm text-mono-sm uppercase tracking-wider text-on-surface font-semibold">Daftar Temuan Pemindaian</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-outline">13 Terdeteksi</span>
+</div>
+<!-- Search Bar -->
+<div class="relative flex items-center mb-space-sm">
+<span class="material-symbols-outlined absolute left-2.5 text-[15px] text-outline pointer-events-none">search</span>
+<input class="w-full h-8 pl-8 pr-2.5 bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm focus:border-primary-container focus:outline-none transition-colors" placeholder="Cari kerentanan atau endpoint..." type="text"/>
+</div>
+<!-- Filter Pills -->
+<div class="flex items-center space-x-1.5 font-mono-sm text-mono-sm">
+<button class="px-2 py-0.5 bg-surface-container-highest text-primary-container font-medium border border-primary-container/40">
+            Semua (13)
+          </button>
+<button class="px-2 py-0.5 bg-surface-container text-secondary hover:text-on-surface transition-colors border border-outline-variant/30">
+            Tinggi (4)
+          </button>
+<button class="px-2 py-0.5 bg-surface-container text-tertiary-fixed-dim hover:text-on-surface transition-colors border border-outline-variant/30">
+            Sedang (7)
+          </button>
+</div>
+</div>
+<!-- Selectable Findings List -->
+<div class="flex flex-col divide-y divide-outline-variant/15 overflow-hidden">
+<!-- Row 1: Selected / Active Row -->
+<div class="relative bg-surface-container/70 border-l-[3px] border-l-[#E5484D] p-space-md hover:bg-surface-container transition-colors cursor-pointer group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="min-w-0 flex-1">
+<div class="flex items-center space-x-1.5 mb-1">
+<span class="font-mono-sm text-mono-sm text-primary-container font-semibold">[AKTIF]</span>
+<h2 class="font-body-md text-body-md font-medium text-on-surface truncate">BOLA / Broken Object Level Authorization (IDOR)</h2>
+</div>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant truncate mb-1.5">
+                GET /api/v2/orders?account_id=9812
+              </div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">Terverifikasi</span>
+<span class="text-outline-variant">•</span>
+<span class="text-[#E5484D] font-medium">Skor CVSS 8.6</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-primary-container transition-transform group-hover:translate-x-0.5">chevron_right</span>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="relative border-l-[3px] border-l-[#E5484D] p-space-md hover:bg-surface-container/40 transition-colors cursor-pointer group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="min-w-0 flex-1">
+<h2 class="font-body-md text-body-md font-medium text-on-surface truncate mb-1">SQL Injection via Blind Timing</h2>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant truncate mb-1.5">
+                POST /v1/auth/reset-password · param: email
+              </div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">Kritis Terisolasi</span>
+<span class="text-outline-variant">•</span>
+<span class="text-[#E5484D] font-medium">Skor CVSS 8.1</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant group-hover:text-on-surface">chevron_right</span>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="relative border-l-[3px] border-l-[#E5484D] p-space-md hover:bg-surface-container/40 transition-colors cursor-pointer group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="min-w-0 flex-1">
+<h2 class="font-body-md text-body-md font-medium text-on-surface truncate mb-1">SSRF via Webhook Callback</h2>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant truncate mb-1.5">
+                POST /api/integrations/webhook · field: target_url
+              </div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">OOB Dikonfirmasi</span>
+<span class="text-outline-variant">•</span>
+<span class="text-[#E5484D] font-medium">Skor CVSS 7.9</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant group-hover:text-on-surface">chevron_right</span>
+</div>
+</div>
+<!-- Row 4 -->
+<div class="relative border-l-[3px] border-l-[#E8A317] p-space-md hover:bg-surface-container/40 transition-colors cursor-pointer group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="min-w-0 flex-1">
+<h2 class="font-body-md text-body-md font-medium text-on-surface truncate mb-1">Reflected Cross-Site Scripting (XSS)</h2>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant truncate mb-1.5">
+                GET /search?q=&lt;svg/onload=...
+              </div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">DOM Execution</span>
+<span class="text-outline-variant">•</span>
+<span class="text-tertiary-fixed-dim font-medium">Skor CVSS 6.1</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant group-hover:text-on-surface">chevron_right</span>
+</div>
+</div>
+<!-- Row 5 -->
+<div class="relative border-l-[3px] border-l-[#E8A317] p-space-md hover:bg-surface-container/40 transition-colors cursor-pointer group">
+<div class="flex items-start justify-between gap-space-xs">
+<div class="min-w-0 flex-1">
+<h2 class="font-body-md text-body-md font-medium text-on-surface truncate mb-1">CORS Wildcard with Credentials</h2>
+<div class="font-mono-sm text-mono-sm text-on-surface-variant truncate mb-1.5">
+                OPTIONS /api/user-data · Access-Control-Allow-Origin: *
+              </div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<span class="text-outline">Misconfig Header</span>
+<span class="text-outline-variant">•</span>
+<span class="text-tertiary-fixed-dim font-medium">Skor CVSS 5.3</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-[16px] text-outline-variant group-hover:text-on-surface">chevron_right</span>
+</div>
+</div>
+</div>
+<!-- Quick summary footer in left panel -->
+<div class="p-space-md bg-surface-container-lowest border-t border-outline-variant/20 flex items-center justify-between font-mono-sm text-mono-sm">
+<span class="text-outline">STATUS MESIN:</span>
+<div class="flex items-center space-x-1.5 text-primary-fixed">
+<span class="inline-block w-1.5 h-1.5 bg-primary-container"></span>
+<span>SINCRON OTOMATIS</span>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Panel Analisis AI & Rekomendasi Remediasi (65% -> lg:col-span-8) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-md">
+<!-- Top Action Bar -->
+<div class="flex flex-wrap items-center justify-between bg-surface-container-low border border-outline-variant/30 p-space-md gap-space-sm">
+<!-- Model Engine Chip -->
+<div class="flex items-center space-x-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-mono-sm text-mono-sm text-outline">ENGINE:</span>
+<span class="font-mono-sm text-mono-sm font-medium text-on-surface px-1.5 py-0.5 bg-surface-container border border-outline-variant/30">
+            Claude 3.5 Sonnet (Sec-Tuned)
+          </span>
+<span class="font-mono-sm text-mono-sm text-outline-variant hidden sm:inline">• Latensi 180ms</span>
+</div>
+<!-- Action Buttons -->
+<div class="flex items-center space-x-space-sm font-mono-sm text-mono-sm">
+<button class="flex items-center space-x-1 px-space-sm py-1 bg-surface-container text-on-surface hover:bg-surface-container-high border border-outline-variant/40 transition-colors">
+<span class="material-symbols-outlined text-[14px]">refresh</span>
+<span>Analisis Ulang</span>
+</button>
+<button class="flex items-center space-x-1 px-space-sm py-1 bg-transparent text-outline hover:text-on-surface hover:bg-surface-container/50 border border-outline-variant/30 transition-colors">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Salin Laporan Markdown</span>
+</button>
+</div>
+</div>
+<!-- Main Detailed Card -->
+<div class="bg-surface-container-low border border-outline-variant/30 p-space-xl space-y-space-xl relative">
+<!-- Technical Crosshair Reticles -->
+<div class="absolute -top-1.5 -left-1.5 font-mono-sm text-outline-variant select-none pointer-events-none text-xs">+</div>
+<div class="absolute -top-1.5 -right-1.5 font-mono-sm text-outline-variant select-none pointer-events-none text-xs">+</div>
+<!-- Selected Finding Header -->
+<div class="space-y-space-xs border-b border-outline-variant/20 pb-space-lg">
+<div class="flex flex-wrap items-center gap-1.5 mb-space-xs">
+<span class="px-2 py-0.5 bg-secondary-container/20 border border-[#E5484D] text-[#E5484D] font-mono-sm text-mono-sm font-semibold tracking-wider">
+              CVSS: 8.6 - TINGGI
+            </span>
+<span class="px-2 py-0.5 bg-surface-container border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm">
+              OWASP A01:2021
+            </span>
+<span class="px-2 py-0.5 bg-surface-container border border-outline-variant/40 text-outline font-mono-sm text-mono-sm">
+              CWE-639
+            </span>
+<span class="px-2 py-0.5 bg-surface-container border border-outline-variant/40 text-primary-fixed-dim font-mono-sm text-mono-sm">
+              POTENSI EKSPLOITASI OTOMATIS
+            </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface font-semibold tracking-tight">
+            Broken Object Level Authorization (IDOR) pada Order Service
+          </h1>
+<p class="font-mono-sm text-mono-sm text-outline">
+            Ditemukan pada audit heuristik runtime · Vektor API tanpa kepemilikan token sesi valid
+          </p>
+</div>
+<!-- Section 01: Ringkasan -->
+<div class="space-y-space-xs">
+<div class="font-label-caps text-label-caps text-primary-fixed tracking-wider uppercase">
+            01. Ringkasan
+          </div>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+            Endpoint <code class="px-1.5 py-0.5 bg-surface-container border border-outline-variant/30 text-primary-container font-mono-sm text-mono-sm">/api/v2/orders</code> menerima parameter <code class="px-1.5 py-0.5 bg-surface-container border border-outline-variant/30 text-primary-container font-mono-sm text-mono-sm">account_id</code> langsung dari query pengguna tanpa memverifikasi hak milik session token pengirim. Penyerang dapat mengganti ID pesanan untuk mengekstrak riwayat transaksi, invoice, dan data alamat pelanggan lain secara masif.
+          </p>
+</div>
+<!-- Section 02: Mengapa Berbahaya -->
+<div class="space-y-space-xs">
+<div class="font-label-caps text-label-caps text-primary-fixed tracking-wider uppercase">
+            02. Mengapa Berbahaya
+          </div>
+<div class="p-space-md bg-surface-container border-l-2 border-l-[#E5484D] text-on-surface space-y-space-xs">
+<p class="font-body-md text-body-md leading-relaxed">
+              Celah ini melewati kontrol otorisasi tingkat objek. Kerugian mencakup pelanggaran privasi data konsumen (GDPR/UU PDP), kebocoran histori belanja kompetitor, dan risiko eksfiltrasi data tanpa meninggalkan anomali pada log autentikasi biasa. Karena request menggunakan kredensial login penyerang yang sah, filter WAF standar seringkali menganggap request ini sebagai lalu lintas normal.
+            </p>
+<div class="flex items-center space-x-space-md pt-1 font-mono-sm text-mono-sm text-outline">
+<span>IMPAK: Kerahasiaan [Tinggi]</span>
+<span>•</span>
+<span>Integritas [Rendah]</span>
+<span>•</span>
+<span>Ketersediaan [Nir-Efek]</span>
+</div>
+</div>
+</div>
+<!-- Section 03: Lokasi Kode -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="font-label-caps text-label-caps text-primary-fixed tracking-wider uppercase">
+              03. Lokasi Kode
+            </div>
+<div class="font-mono-sm text-mono-sm text-outline-variant flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px]">code</span>
+<span>python-runtime</span>
+</div>
+</div>
+<!-- Code Header Filepath -->
+<div class="bg-surface-container-highest px-space-md py-1.5 border border-outline-variant/30 font-mono-sm text-mono-sm text-on-surface flex items-center justify-between">
+<span class="text-primary-fixed">backend/services/order_controller.py <span class="text-outline">: baris 42</span></span>
+<span class="text-outline text-xs">Vulnerable Segment</span>
+</div>
+<!-- Inset Code Block -->
+<div class="bg-surface-container-lowest border-x border-b border-outline-variant/30 p-space-md font-mono-sm text-mono-sm leading-relaxed overflow-x-auto select-text">
+<div class="text-outline-variant select-none"><span class="inline-block w-8 text-right mr-3 text-outline">40</span><span class="text-primary">def</span> <span class="text-primary-fixed">get_customer_orders</span>(request):</div>
+<div class="text-on-surface select-none"><span class="inline-block w-8 text-right mr-3 text-outline">41</span>    account_id = request.args.get(<span class="text-tertiary-fixed-dim">'account_id'</span>)</div>
+<div class="bg-[#E5484D]/15 border-l-2 border-l-[#E5484D] -mx-space-md px-space-md py-0.5 text-[#ffb4ab]">
+<span class="inline-block w-8 text-right mr-3 text-[#E5484D] font-bold select-none">[!] 42</span>    orders = db.query(Order).filter(Order.account_id == account_id).all()
+            </div>
+<div class="text-on-surface select-none"><span class="inline-block w-8 text-right mr-3 text-outline">43</span> <span class="text-primary">return</span> jsonify([o.serialize() <span class="text-primary">for</span> o <span class="text-primary">in</span> orders])</div>
+</div>
+</div>
+<!-- Section 04: Cara Memperbaiki (Diff Code) -->
+<div class="space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="font-label-caps text-label-caps text-primary-fixed tracking-wider uppercase">
+              04. Cara Memperbaiki (Diff Code)
+            </div>
+<div class="flex items-center space-x-2 font-mono-sm text-mono-sm">
+<span class="text-outline">PATCH SUGGESTION:</span>
+<span class="px-1.5 py-0.2 bg-primary-container text-on-primary-container font-semibold">VERIFIED SAFE</span>
+</div>
+</div>
+<div class="bg-surface-container-highest px-space-md py-1.5 border border-outline-variant/30 font-mono-sm text-mono-sm text-on-surface flex items-center justify-between">
+<span>Perbandingan Perubahan Otorisasi Sesi</span>
+<span class="text-outline">Unified Diff view</span>
+</div>
+<div class="bg-surface-container-lowest border-x border-b border-outline-variant/30 font-mono-sm text-mono-sm leading-relaxed overflow-x-auto select-text p-space-md">
+<!-- Line Removed -->
+<div class="bg-[#E5484D]/15 text-[#ffb4ab] border-l-2 border-l-[#E5484D] -mx-space-md px-space-md py-0.5">
+<span class="inline-block w-9 text-right mr-3 text-[#E5484D] select-none font-semibold">- 42</span>- orders = db.query(Order).filter(Order.account_id == account_id).all()
+            </div>
+<!-- Lines Added -->
+<div class="bg-[#22c55e]/15 text-[#86efac] border-l-2 border-l-[#22c55e] -mx-space-md px-space-md py-0.5">
+<span class="inline-block w-9 text-right mr-3 text-[#22c55e] select-none font-semibold">+ 42</span>+ session_user = get_authenticated_user(request)
+            </div>
+<div class="bg-[#22c55e]/15 text-[#86efac] border-l-2 border-l-[#22c55e] -mx-space-md px-space-md py-0.5">
+<span class="inline-block w-9 text-right mr-3 text-[#22c55e] select-none font-semibold">+ 43</span>+ if str(session_user.id) != str(account_id) and not session_user.is_admin:
+            </div>
+<div class="bg-[#22c55e]/15 text-[#86efac] border-l-2 border-l-[#22c55e] -mx-space-md px-space-md py-0.5">
+<span class="inline-block w-9 text-right mr-3 text-[#22c55e] select-none font-semibold">+ 44</span>+     raise ForbiddenException("Akses data pesanan ditolak.")
+            </div>
+<div class="bg-[#22c55e]/15 text-[#86efac] border-l-2 border-l-[#22c55e] -mx-space-md px-space-md py-0.5">
+<span class="inline-block w-9 text-right mr-3 text-[#22c55e] select-none font-semibold">+ 45</span>+ orders = db.query(Order).filter(Order.account_id == session_user.id).all()
+            </div>
+</div>
+</div>
+<!-- Section 05: Referensi -->
+<div class="space-y-space-xs pt-space-xs">
+<div class="font-label-caps text-label-caps text-primary-fixed tracking-wider uppercase">
+            05. Referensi Teknis &amp; Basis Pengetahuan
+          </div>
+<div class="flex flex-wrap gap-2 pt-1">
+<a class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[13px] text-primary-container">link</span>
+<span>OWASP Top 10:2021 A01 - Broken Access Control</span>
+</a>
+<a class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[13px] text-primary-container">link</span>
+<span>CWE-639: Authorization Bypass Through User-Controlled Key</span>
+</a>
+<a class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1.5 transition-colors" href="#">
+<span class="material-symbols-outlined text-[13px] text-primary-container">link</span>
+<span>NIST SP 800-95 Guide to Secure Web Services</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Bottom Chat / Follow-up Assistant Bar -->
+<div class="bg-surface-container-low border border-outline-variant/30 p-space-md space-y-space-sm relative">
+<div class="flex items-center justify-between font-mono-sm text-mono-sm text-outline pb-1 border-b border-outline-variant/15">
+<span class="flex items-center space-x-1 text-on-surface">
+<span class="material-symbols-outlined text-[14px] text-primary-fixed">smart_toy</span>
+<span class="font-medium">Konsol Interaktif ProbeX AI</span>
+</span>
+<span>Tersedia untuk pertanyaan kontekstual</span>
+</div>
+<!-- Input Bar with Send Button -->
+<div class="flex items-center space-x-space-xs">
+<div class="relative flex-1">
+<input class="w-full h-10 px-3 bg-surface-container-lowest border border-outline-variant/40 text-on-surface font-mono-sm text-mono-sm focus:border-primary-container focus:outline-none transition-colors" placeholder="Tanya soal temuan ini atau minta skrip pengujian..." type="text"/>
+</div>
+<button class="h-10 px-4 bg-primary-container hover:bg-primary-fixed text-on-primary-container font-mono-sm text-mono-sm font-semibold uppercase flex items-center justify-center space-x-1 transition-colors">
+<span>Kirim</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</button>
+</div>
+<!-- Suggestion Chips -->
+<div class="flex flex-wrap items-center gap-2 pt-0.5">
+<button class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/30 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1 transition-colors">
+<span>⚡</span>
+<span>Jelaskan lebih sederhana</span>
+</button>
+<button class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/30 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1 transition-colors">
+<span>🛠</span>
+<span>Buat patch kodenya</span>
+</button>
+<button class="px-2.5 py-1 bg-surface-container hover:bg-surface-container-high border border-outline-variant/30 text-on-surface font-mono-sm text-mono-sm flex items-center space-x-1 transition-colors">
+<span>🧪</span>
+<span>Buat PoC curl script</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

@@ -1,0 +1,121 @@
+{
+  "target": "http://httpbin.org",
+  "scan_status": "COMPLETED",
+  "timestamp": "2026-11-16T14:43:23.045105",
+  "requests_used": 6,
+  "endpoints_found": [
+    "http://httpbin.org",
+    "http://httpbin.org/forms/post",
+    "http://httpbin.org/headers?show_env=1",
+    "http://httpbin.org/post"
+  ],
+  "findings": [
+    {
+      "title": "Missing Security Header: Strict-Transport-Security",
+      "severity": "low",
+      "detail": "HSTS missing – enables HTTPS enforcement",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Strict-Transport-Security"
+    },
+    {
+      "title": "Missing Security Header: Content-Security-Policy",
+      "severity": "low",
+      "detail": "CSP missing – XSS mitigation reduced",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Content-Security-Policy"
+    },
+    {
+      "title": "Missing Security Header: X-Frame-Options",
+      "severity": "low",
+      "detail": "X-Frame-Options missing – clickjacking risk",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "X-Frame-Options"
+    },
+    {
+      "title": "Missing Security Header: X-XSS-Protection",
+      "severity": "low",
+      "detail": "X-XSS-Protection missing (legacy but still useful)",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "X-XSS-Protection"
+    },
+    {
+      "title": "Missing Security Header: Referrer-Policy",
+      "severity": "low",
+      "detail": "Referrer-Policy missing",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Referrer-Policy"
+    },
+    {
+      "title": "Missing Security Header: Permissions-Policy",
+      "severity": "low",
+      "detail": "Permissions-Policy missing",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Permissions-Policy"
+    },
+    {
+      "title": "Missing Security Header: Cross-Origin-Opener-Policy",
+      "severity": "low",
+      "detail": "COOP missing",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Cross-Origin-Opener-Policy"
+    },
+    {
+      "title": "Missing Security Header: Cross-Origin-Resource-Policy",
+      "severity": "low",
+      "detail": "CORP missing",
+      "evidence": "",
+      "url": "http://httpbin.org",
+      "method": "GET",
+      "parameter": "",
+      "evidence_snippet": "Cross-Origin-Resource-Policy"
+    }
+  ],
+  "risk_summary": {
+    "risk_level": "MEDIUM RISK",
+    "risk_score": 8,
+    "severity_breakdown": {
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 8,
+      "info": 0
+    },
+    "thresholds": {
+      "critical": 30,
+      "high": 15,
+      "medium": 6,
+      "low": 1,
+      "safe": 0
+    },
+    "weights": {
+      "critical": 10,
+      "high": 6,
+      "medium": 3,
+      "low": 1,
+      "info": 0
+    }
+  },
+  "technologies": [],
+  "extra": {}
+}

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed-dim":"#afd505","surface-variant":"#343531","inverse-surface":"#e4e2dd","on-secondary-fixed-variant":"#92011a","surface-container":"#1f201d","outline-variant":"#454934","error":"#ffb4ab","secondary":"#ffb3b0","on-error":"#690005","on-tertiary":"#432c00","on-primary-fixed":"#171e00","secondary-container":"#92011a","on-error-container":"#ffdad6","on-primary-fixed-variant":"#3d4c00","primary-fixed":"#caf233","inverse-on-surface":"#30312d","on-tertiary-fixed-variant":"#604100","surface-container-high":"#2a2a27","tertiary":"#fffcff","tertiary-fixed-dim":"#ffba3e","on-secondary-fixed":"#410006","surface-container-low":"#1b1c19","surface":"#131411","surface-dim":"#131411","on-primary":"#293500","secondary-fixed":"#ffdad8","on-tertiary-fixed":"#281900","secondary-fixed-dim":"#ffb3b0","on-surface-variant":"#c5c9ae","surface-tint":"#afd505","on-tertiary-container":"#855b00","inverse-primary":"#526600","on-primary-container":"#566b00","on-secondary-container":"#ff9996","on-surface":"#e4e2dd","tertiary-fixed":"#ffdeae","primary-container":"#c8f031","on-secondary":"#68000f","surface-bright":"#393936","background":"#131411","surface-container-lowest":"#0e0f0c","surface-container-highest":"#343531","outline":"#8f937a","primary":"#fdffe8","tertiary-container":"#ffdba7"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","margin":"1rem","space-xl":"1.5rem","margin-desktop":"2rem","space-md":"0.75rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","space-lg":"1rem"},"fontFamily":{"mono-lg":["JetBrains Mono"],"body-lg":["Geist"],"mono-md":["JetBrains Mono"],"mono-sm":["JetBrains Mono"],"body-sm":["Geist"],"body-md":["Geist"],"headline-xl-mobile":["Geist"],"headline-md":["Geist"],"label-caps":["JetBrains Mono"],"headline-xl":["Geist"],"headline-lg":["Geist"]},"fontSize":{"mono-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["15px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"mono-md":["12px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"mono-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"500"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-[72px] bg-surface-container-low border-r border-outline-variant/30 z-50 flex flex-col items-center justify-between py-space-md select-none"><div class="w-full flex flex-col items-center"><div class="w-full flex flex-col items-center pb-space-lg mb-space-sm border-b border-outline-variant/20"><img alt="ProbeX Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBWw4n6tB3ZVuNKbO3fsFePVXlMVeCniOGOtZ0ygJG2Y_cMGEp7vXQXpj2sNxeadBrL9FqSFoh03oXKB2v1eObVMHo9MV3NkKwwXsCknGD065XilRSU_vHq3dn2V2i1JxBazUeh27OlC5B2hDdROgDAkQHijfZsoMSswI1s7rfHC2enGqhgapazlexdFcjjxBDfGEdLj0Bk4nc_-bAMIMwTB4TrAQ8Te9GVWA"/><span class="font-label-caps text-label-caps tracking-widest text-primary-fixed mt-1">PROBEX</span></div><nav class="w-full flex flex-col space-y-space-xs" data-active-classes="text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60"><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="pemindai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">radar</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pemindai</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="analisis-ai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">terminal</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Analisis AI</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors group" data-path="pengaturan-api" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">tune</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pengaturan</span></a><a aria-current="page" class="w-full flex flex-col items-center justify-center py-space-sm transition-colors group text-primary-container font-mono-sm relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container/60" data-path="monitor-poisoning" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">security_update_warning</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Monitor</span></a></nav></div><div class="w-full flex flex-col items-center pt-space-sm border-t border-outline-variant/20"><button class="w-10 h-10 flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors rounded-DEFAULT mb-space-xs" title="Terminal Konsol"><span class="material-symbols-outlined text-[18px]">code</span></button><div class="font-mono-sm text-mono-sm text-outline-variant">v1.4</div></div></aside><div class="pl-[72px] min-h-screen flex flex-col"><header class="fixed top-0 left-[72px] right-0 h-14 bg-surface-container-lowest/90 backdrop-blur-md border-b border-outline-variant/30 z-40 flex items-center justify-between px-gutter-desktop"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm text-outline"><span class="text-on-surface-variant">PROBEX</span><span class="text-outline-variant">/</span><span class="text-primary font-medium tracking-tight uppercase">INSTRUMEN INSPEKSI</span></div></div><div class="flex items-center space-x-space-lg"><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/40 rounded-DEFAULT"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-mono-sm text-mono-sm text-on-surface uppercase">Target: Siap</span></div><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-outline-variant/30 rounded-DEFAULT font-mono-sm text-mono-sm"><span class="text-outline">RTT:</span><span class="text-primary-fixed">24ms</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface-container-lowest w-full px-gutter-desktop py-gutter"><div class="flex flex-col w-full space-y-space-md">
+<!-- Top Target Context Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-sm bg-surface-container-low p-space-sm rounded-DEFAULT border border-outline-variant/30 text-on-surface">
+<div class="flex items-center space-x-space-md">
+<div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm text-outline">
+<span class="text-primary-container font-medium uppercase tracking-wider">TARGET:</span>
+<span class="text-on-surface bg-surface-container-lowest px-space-xs py-0.5 rounded-DEFAULT border border-outline-variant/40 font-mono-sm">apache-cluster-node-04</span>
+<span class="text-outline-variant">::</span>
+<span class="text-on-surface-variant font-mono-sm">/var/log/apache2/access.log</span>
+</div>
+<div class="hidden sm:flex items-center space-x-1.5 px-2 py-0.5 bg-surface-container-lowest rounded-DEFAULT border border-outline-variant/30 font-mono-sm text-mono-sm text-outline">
+<span>PID: <span class="text-on-surface">41922</span></span>
+<span class="text-outline-variant">|</span>
+<span>DAEMON: <span class="text-on-surface">httpd-worker</span></span>
+</div>
+</div>
+<div class="flex items-center space-x-space-md font-mono-sm text-mono-sm">
+<div class="flex items-center space-x-space-xs px-2.5 py-1 bg-surface-container-lowest border border-outline-variant/40 rounded-DEFAULT">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="font-label-caps text-label-caps tracking-widest text-primary-fixed uppercase">LIVE STREAMING</span>
+</div>
+<button class="flex items-center space-x-1 px-3 py-1 bg-surface-container hover:bg-surface-container-high text-on-surface border border-outline-variant/40 rounded-DEFAULT transition-colors" id="pauseToggleBtn" onclick="togglePause()">
+<span class="material-symbols-outlined text-[16px] text-primary-fixed" id="pauseIcon">pause</span>
+<span class="font-mono-sm text-mono-sm" id="pauseLabel">Jeda Pemantauan</span>
+</button>
+</div>
+</div>
+<!-- Telemetry KPI Strip (4 Compact Blocks) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm">
+<!-- Stat 1 -->
+<div class="relative bg-surface-container-low p-space-md border border-outline-variant/30 rounded-DEFAULT flex flex-col justify-between overflow-hidden">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Permintaan Dipantau</div>
+<div class="flex items-baseline space-x-2 mt-1">
+<span class="font-mono-lg text-[22px] leading-tight font-medium text-on-surface">1,284,920</span>
+<span class="font-mono-sm text-mono-sm text-primary-fixed">+142 req/s</span>
+</div>
+<div class="mt-2 text-[10px] font-mono-sm text-outline">Akumulasi sesi 24 jam</div>
+</div>
+<!-- Stat 2 -->
+<div class="relative bg-surface-container-low p-space-md border border-outline-variant/30 rounded-DEFAULT flex flex-col justify-between overflow-hidden">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Mencurigakan</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded-DEFAULT bg-tertiary-fixed-dim/10 border border-tertiary-fixed-dim/40 text-tertiary-fixed-dim font-mono-sm text-[10px]">ANOMALI</span>
+</div>
+<div class="flex items-baseline space-x-2 mt-1">
+<span class="font-mono-lg text-[22px] leading-tight font-medium text-tertiary-fixed-dim">48</span>
+<span class="font-mono-sm text-mono-sm text-outline">vektor teridentifikasi</span>
+</div>
+<div class="mt-2 text-[10px] font-mono-sm text-outline">Ratio: 0.0037% dari total stream</div>
+</div>
+<!-- Stat 3 -->
+<div class="relative bg-surface-container-low p-space-md border border-outline-variant/30 rounded-DEFAULT flex flex-col justify-between overflow-hidden">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Diblokir Otomatis</span>
+<span class="inline-flex items-center px-1.5 py-0.2 rounded-DEFAULT bg-secondary-container/40 border border-secondary text-secondary font-mono-sm text-[10px]">WAF DROP</span>
+</div>
+<div class="flex items-baseline space-x-2 mt-1">
+<span class="font-mono-lg text-[22px] leading-tight font-medium text-secondary">19</span>
+<span class="font-mono-sm text-mono-sm text-secondary/80">IP Terkarantina</span>
+</div>
+<div class="mt-2 text-[10px] font-mono-sm text-outline">ModSecurity Rule #8912/Apache</div>
+</div>
+<!-- Stat 4 -->
+<div class="relative bg-surface-container-low p-space-md border border-outline-variant/30 rounded-DEFAULT flex flex-col justify-between overflow-hidden">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="font-label-caps text-label-caps text-outline uppercase tracking-wider">Terakhir Diperbarui</div>
+<div class="flex items-baseline space-x-1 mt-1">
+<span class="font-mono-lg text-[18px] leading-tight font-medium text-primary-fixed">14:02:44.810</span>
+<span class="font-mono-sm text-mono-sm text-outline">WIB</span>
+</div>
+<div class="mt-2 text-[10px] font-mono-sm text-outline">Sinkronisasi: IPC UNIX Socket (OK)</div>
+</div>
+</div>
+<!-- Filters Row -->
+<div class="bg-surface-container-low p-space-sm rounded-DEFAULT border border-outline-variant/30 flex flex-wrap items-center gap-space-sm">
+<!-- Search Input -->
+<div class="flex-1 min-w-[280px] relative">
+<span class="material-symbols-outlined absolute left-2.5 top-1/2 -translate-y-1/2 text-[18px] text-outline">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded-DEFAULT pl-8 pr-3 py-1.5 font-mono-sm text-mono-sm text-on-surface placeholder:text-outline-variant focus:outline-none focus:border-primary-container" placeholder="Cari IP, payload, User-Agent, atau path..." type="text" value=""/>
+</div>
+<!-- Severity Filter -->
+<div class="relative">
+<select class="bg-surface-container-lowest border border-outline-variant/40 rounded-DEFAULT px-3 py-1.5 font-mono-sm text-mono-sm text-on-surface focus:outline-none focus:border-primary-container appearance-none pr-8 cursor-pointer">
+<option>Tingkat Keparahan: Semua (Normal + Anomali)</option>
+<option>Kritis / Blokir (Drop WAF)</option>
+<option>Mencurigakan (Anomali Cache/Log)</option>
+<option>Hanya Normal</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-outline pointer-events-none">expand_more</span>
+</div>
+<!-- Detection Type Filter -->
+<div class="relative">
+<select class="bg-surface-container-lowest border border-outline-variant/40 rounded-DEFAULT px-3 py-1.5 font-mono-sm text-mono-sm text-on-surface focus:outline-none focus:border-primary-container appearance-none pr-8 cursor-pointer">
+<option>Jenis Deteksi: Log Poisoning &amp; Cache Smuggling</option>
+<option>Log Injection (PHP/Bash LFI)</option>
+<option>Unkeyed Header / Host Poisoning</option>
+<option>Hex Encoded CRLF Injection</option>
+</select>
+<span class="material-symbols-outlined absolute right-2 top-1/2 -translate-y-1/2 text-[16px] text-outline pointer-events-none">expand_more</span>
+</div>
+<!-- Time Range Segmented Control -->
+<div class="flex items-center bg-surface-container-lowest border border-outline-variant/40 rounded-DEFAULT p-0.5 font-mono-sm text-mono-sm">
+<button class="px-2.5 py-1 text-outline hover:text-on-surface transition-colors">15m</button>
+<button class="px-2.5 py-1 bg-surface-container-high text-primary-container rounded-DEFAULT font-medium">1j (Aktif)</button>
+<button class="px-2.5 py-1 text-outline hover:text-on-surface transition-colors">24j</button>
+</div>
+<!-- Export Button -->
+<button class="flex items-center space-x-1 px-3 py-1.5 bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 text-on-surface rounded-DEFAULT font-mono-sm text-mono-sm transition-colors ml-auto">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+<span>Ekspor Log (CSV/JSON)</span>
+</button>
+</div>
+<!-- Main Workspace Grid (65% / 35%) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Left Column: Live Server Log Stream (8 of 12 cols = 66.6%) -->
+<div class="lg:col-span-8 flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between px-space-xs">
+<div class="flex items-center space-x-space-xs">
+<span class="font-headline-md text-headline-md font-medium text-on-surface">Aliran Log Server Real-Time</span>
+<span class="text-outline font-mono-sm text-mono-sm">(/var/log/apache2/access.log)</span>
+</div>
+<div class="flex items-center space-x-2 text-outline font-mono-sm text-[11px]">
+<span>Buffer: 250 baris</span>
+<span>•</span>
+<span class="text-primary-fixed">Auto-scroll: ON</span>
+</div>
+</div>
+<!-- Log Table Container -->
+<div class="bg-surface-container-lowest border border-outline-variant/30 rounded-DEFAULT overflow-hidden">
+<!-- Table Header -->
+<div class="grid grid-cols-12 bg-surface-container-low border-b border-outline-variant/40 px-3 py-2 font-label-caps text-label-caps text-outline uppercase tracking-wider select-none">
+<div class="col-span-2">Waktu (WIB)</div>
+<div class="col-span-2">IP Klien</div>
+<div class="col-span-1">Method</div>
+<div class="col-span-2">Path</div>
+<div class="col-span-4">Header / User-Agent yang Dicurigai</div>
+<div class="col-span-1 text-right">Status</div>
+</div>
+<!-- Table Stream Body -->
+<div class="divide-y divide-outline-variant/20 font-mono-sm text-mono-sm">
+<!-- Row 1: Normal -->
+<div class="grid grid-cols-12 items-center px-3 py-2 text-on-surface hover:bg-surface-container-low/50 transition-colors">
+<div class="col-span-2 text-outline">14:02:44</div>
+<div class="col-span-2 text-on-surface font-medium">103.22.180.12</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-surface-container rounded-DEFAULT text-primary-fixed text-[10px]">GET</span></div>
+<div class="col-span-2 truncate text-on-surface-variant font-mono-sm" title="/assets/app.js">/assets/app.js</div>
+<div class="col-span-4 truncate text-outline" title="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36">Mozilla/5.0 (Windows NT 10.0; Win64)</div>
+<div class="col-span-1 text-right font-medium text-primary-fixed">200 OK</div>
+</div>
+<!-- Row 2: MENCURIGAKAN - LOG POISONING (EXPANDED INSPECTION VIEW) -->
+<div class="border-l-4 border-l-secondary bg-secondary-container/10">
+<!-- Row summary trigger -->
+<div class="grid grid-cols-12 items-center px-3 py-2.5 text-secondary cursor-pointer hover:bg-secondary-container/15 transition-colors">
+<div class="col-span-2 text-secondary/90 font-medium">14:02:41</div>
+<div class="col-span-2 text-secondary font-bold flex items-center space-x-1">
+<span>185.220.101.5</span>
+<span class="material-symbols-outlined text-[14px]">warning</span>
+</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-secondary-container/50 text-secondary rounded-DEFAULT text-[10px] font-bold">GET</span></div>
+<div class="col-span-2 truncate text-on-surface font-semibold" title="/index.php">/index.php</div>
+<div class="col-span-4 truncate text-secondary font-mono-sm bg-secondary-container/30 px-1 py-0.5 rounded-DEFAULT" title="&lt;?php system($_GET['c']); ?&gt;">
+                &lt;?php system($_GET['c']); ?&gt;
+              </div>
+<div class="col-span-1 text-right font-bold text-secondary">400 BR</div>
+</div>
+<!-- Inset Expanded Detail Panel -->
+<div class="px-4 py-3 bg-[#0a0b09] border-t border-outline-variant/30 space-y-3">
+<div class="flex items-center justify-between border-b border-outline-variant/20 pb-2">
+<div class="flex items-center space-x-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-DEFAULT bg-secondary-container/60 text-secondary font-label-caps text-label-caps">
+                    VEKTOR TERDETEKSI: LOG INJECTION / LFI PROBE
+                  </span>
+<span class="text-outline font-mono-sm text-[11px]">Node: Tor Exit Node (DE)</span>
+</div>
+<div class="flex items-center space-x-2 font-mono-sm text-[11px]">
+<button class="px-2 py-0.5 bg-surface-container hover:bg-surface-container-high text-on-surface border border-outline-variant/40 rounded-DEFAULT">Salin cURL</button>
+<button class="px-2 py-0.5 bg-secondary hover:bg-secondary-fixed text-on-secondary rounded-DEFAULT font-semibold">Tolak IP Permanen</button>
+</div>
+</div>
+<!-- Raw Apache Format Log Dump -->
+<div>
+<div class="font-label-caps text-label-caps text-outline uppercase tracking-wider mb-1">Raw Apache Combined Format:</div>
+<div class="p-2.5 bg-surface-container-lowest rounded-DEFAULT border border-outline-variant/30 font-mono-sm text-[11px] leading-relaxed break-all">
+<span class="text-outline">185.220.101.5 - - [24/Oct/2024:14:02:41 +0700] "GET /index.php HTTP/1.1" 400 312 "-" "</span><span class="text-secondary font-bold bg-secondary-container/30 px-1 rounded-DEFAULT">&lt;?php system($_GET['cmd']); ?&gt;</span><span class="text-outline">"</span>
+</div>
+</div>
+<!-- Analysis & Diagnostics -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm pt-1">
+<div class="p-2.5 bg-surface-container-low rounded-DEFAULT border border-outline-variant/20 space-y-1">
+<div class="flex items-center space-x-1 text-tertiary-fixed-dim font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[14px]">crisis_alert</span>
+<span>Diagnosa Anomali Payload</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Upaya injeksi skrip PHP ke header User-Agent Apache access.log untuk dieksekusi via celah LFI (Local File Inclusion) pada path <code class="text-primary-fixed font-mono-sm">/include.php?file=access.log</code>.
+                  </p>
+</div>
+<div class="p-2.5 bg-surface-container-low rounded-DEFAULT border border-outline-variant/20 space-y-1">
+<div class="flex items-center space-x-1 text-primary-fixed font-label-caps text-label-caps uppercase">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>Tindakan Defensif Otomatis</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                    Koneksi diputus seketika oleh <strong class="text-on-surface">WAF Rule #8912</strong> (ModSecurity Engine). IP klien telah dipindahkan ke daftar karantina selama 24 jam.
+                  </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: MENCURIGAKAN - CACHE POISONING -->
+<div class="border-l-4 border-l-tertiary-fixed-dim bg-tertiary-fixed-dim/5">
+<div class="grid grid-cols-12 items-center px-3 py-2 text-on-surface hover:bg-tertiary-fixed-dim/10 transition-colors">
+<div class="col-span-2 text-tertiary-fixed-dim font-medium">14:02:38</div>
+<div class="col-span-2 text-on-surface font-medium">45.154.255.89</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-tertiary-fixed-dim/20 text-tertiary-fixed-dim rounded-DEFAULT text-[10px]">GET</span></div>
+<div class="col-span-2 truncate text-on-surface font-mono-sm" title="/static/theme.css">/static/theme.css</div>
+<div class="col-span-4 truncate text-tertiary-fixed-dim font-mono-sm" title="X-Forwarded-Host: evil-cdn.attacker.com">
+<span class="text-outline">Header:</span> X-Forwarded-Host: evil-cdn.attacker.com
+              </div>
+<div class="col-span-1 text-right font-medium text-tertiary-fixed-dim">304 NM</div>
+</div>
+<div class="px-3 pb-2 pt-0.5 text-[11px] font-mono-sm text-outline flex items-center space-x-2">
+<span class="text-tertiary-fixed-dim font-bold">↳ [PERINGATAN CACHE]:</span>
+<span>Unkeyed header injeksi terdeteksi pada downstream Apache Reverse Proxy cache key.</span>
+</div>
+</div>
+<!-- Row 4: Normal -->
+<div class="grid grid-cols-12 items-center px-3 py-2 text-on-surface hover:bg-surface-container-low/50 transition-colors">
+<div class="col-span-2 text-outline">14:02:35</div>
+<div class="col-span-2 text-on-surface font-medium">114.124.21.90</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-surface-container rounded-DEFAULT text-on-surface text-[10px]">POST</span></div>
+<div class="col-span-2 truncate text-on-surface-variant font-mono-sm" title="/api/v1/telemetry">/api/v1/telemetry</div>
+<div class="col-span-4 truncate text-outline" title="ProbeX-Agent/1.4 (Linux-x86_64)">ProbeX-Agent/1.4</div>
+<div class="col-span-1 text-right font-medium text-outline">204 NC</div>
+</div>
+<!-- Row 5: Normal -->
+<div class="grid grid-cols-12 items-center px-3 py-2 text-on-surface hover:bg-surface-container-low/50 transition-colors">
+<div class="col-span-2 text-outline">14:02:30</div>
+<div class="col-span-2 text-on-surface font-medium">180.252.12.1</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-surface-container rounded-DEFAULT text-primary-fixed text-[10px]">GET</span></div>
+<div class="col-span-2 truncate text-on-surface-variant font-mono-sm" title="/favicon.ico">/favicon.ico</div>
+<div class="col-span-4 truncate text-outline" title="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)">Mozilla/5.0 (Macintosh)</div>
+<div class="col-span-1 text-right font-medium text-primary-fixed">200 OK</div>
+</div>
+<!-- Row 6: Normal -->
+<div class="grid grid-cols-12 items-center px-3 py-2 text-on-surface hover:bg-surface-container-low/50 transition-colors">
+<div class="col-span-2 text-outline">14:02:28</div>
+<div class="col-span-2 text-on-surface font-medium">103.22.180.12</div>
+<div class="col-span-1"><span class="px-1 py-0.5 bg-surface-container rounded-DEFAULT text-primary-fixed text-[10px]">GET</span></div>
+<div class="col-span-2 truncate text-on-surface-variant font-mono-sm" title="/assets/main.css">/assets/main.css</div>
+<div class="col-span-4 truncate text-outline" title="Mozilla/5.0 (Windows NT 10.0; Win64)">Mozilla/5.0 (Windows NT 10.0; Win64)</div>
+<div class="col-span-1 text-right font-medium text-primary-fixed">200 OK</div>
+</div>
+</div>
+<!-- Footer status bar of table -->
+<div class="flex items-center justify-between px-3 py-1.5 bg-surface-container-low border-t border-outline-variant/30 font-mono-sm text-[11px] text-outline">
+<div class="flex items-center space-x-2">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-fixed"></span>
+<span>Sensor ModSecurity: AKTIF (Engine On)</span>
+</div>
+<div class="flex items-center space-x-4">
+<span>Filter Hasil: 6 / 12,410 log</span>
+<button class="hover:text-on-surface underline">Bersihkan Tampilan</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Frequency Chart & Active Alerts (4 of 12 cols = 33.3%) -->
+<div class="lg:col-span-4 flex flex-col space-y-space-md">
+<!-- Minimal Technical Line Chart Panel -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-DEFAULT p-space-md relative flex flex-col">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="flex items-center justify-between mb-2">
+<span class="font-headline-md text-headline-md font-medium text-on-surface">Frekuensi Upaya Poisoning</span>
+<span class="font-mono-sm text-[11px] text-outline">(1 Jam Terakhir)</span>
+</div>
+<div class="text-[11px] font-mono-sm text-outline mb-3 flex items-center space-x-2">
+<span class="w-2.5 h-[1.5px] bg-primary-container inline-block"></span>
+<span>Ambang Deteksi Anomali: &gt;5 evt/min</span>
+</div>
+<!-- Minimal SVG Oscilloscope Chart -->
+<div class="w-full h-36 bg-surface-container-lowest border border-outline-variant/30 rounded-DEFAULT p-2 relative flex flex-col justify-end">
+<svg class="w-full h-24 overflow-visible" preserveaspectratio="none" viewbox="0 0 320 80">
+<!-- Subtle Hairline Grid -->
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="320" y1="20" y2="20"></line>
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="320" y1="40" y2="40"></line>
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="1" x1="0" x2="320" y1="60" y2="60"></line>
+<!-- Vertical Time Markers -->
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="0.8" x1="80" x2="80" y1="0" y2="80"></line>
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="0.8" x1="160" x2="160" y1="0" y2="80"></line>
+<line stroke="#2A2C26" stroke-dasharray="2,2" stroke-width="0.8" x1="240" x2="240" y1="0" y2="80"></line>
+<!-- Technical Line with Sharp Peaks at 13:20 (x=105) and 14:02 (x=310) -->
+<polyline fill="none" points="
+                0,72 
+                20,74 
+                40,71 
+                60,70 
+                80,68 
+                95,65 
+                105,18 
+                115,50 
+                130,68 
+                150,72 
+                170,70 
+                190,66 
+                210,69 
+                230,64 
+                250,71 
+                270,68 
+                290,60 
+                302,35 
+                310,12 
+                320,24
+              " stroke="#C8F031" stroke-width="1.5"></polyline>
+<!-- Peak Indicators (Reticles) -->
+<!-- Peak 1 at 13:20 -->
+<circle cx="105" cy="18" fill="#0E0F0C" r="2.5" stroke="#C8F031" stroke-width="1.5"></circle>
+<!-- Peak 2 at 14:02 -->
+<circle cx="310" cy="12" fill="#0E0F0C" r="3" stroke="#E5484D" stroke-width="2"></circle>
+</svg>
+<!-- Baseline Axis Labels -->
+<div class="flex justify-between items-center text-[10px] font-mono-sm text-outline pt-2 border-t border-outline-variant/30 mt-1">
+<span>13:00</span>
+<span>13:15</span>
+<span>13:30</span>
+<span>13:45</span>
+<span class="text-primary-fixed">14:00</span>
+</div>
+</div>
+<div class="mt-2 flex items-center justify-between text-[11px] font-mono-sm">
+<span class="text-outline">Puncak Tertinggi: <strong class="text-secondary font-semibold">18 anomali/mnt</strong> (14:02)</span>
+<span class="text-outline-variant font-mono-sm">METRIC: POISON_EVENT</span>
+</div>
+</div>
+<!-- Active Alerts Section -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-DEFAULT p-space-md flex flex-col space-y-space-sm relative">
+<div class="absolute top-1 right-2 text-outline-variant font-mono-sm text-[10px] select-none">+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">security_update_warning</span>
+<span class="font-headline-md text-headline-md font-medium text-on-surface">Peringatan Aktif</span>
+</div>
+<span class="px-1.5 py-0.5 bg-secondary-container/40 border border-secondary text-secondary font-mono-sm text-[11px] rounded-DEFAULT">3 TIDAK TERSELESAIKAN</span>
+</div>
+<div class="space-y-space-xs pt-1">
+<!-- Alert Card 1 (Red) -->
+<div class="border-l-4 border-l-secondary bg-surface-container-lowest p-space-sm rounded-DEFAULT border-r border-t border-b border-outline-variant/30 hover:border-outline-variant/60 transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-secondary font-bold uppercase tracking-wider">KRITIS • LOG POISONING</span>
+<span class="text-outline font-mono-sm text-[10px]">2 menit lalu</span>
+</div>
+<div class="font-mono-md text-mono-md font-semibold text-on-surface mt-1">PHP LFI Trigger Attempt</div>
+<div class="font-mono-sm text-mono-sm text-outline mt-0.5">
+              IP: <span class="text-on-surface-variant">185.220.101.5</span> (Tor Exit Node)
+            </div>
+<div class="mt-2 pt-1 border-t border-outline-variant/20 flex items-center justify-between font-mono-sm text-[11px]">
+<span class="text-outline">Injeksi: User-Agent header</span>
+<a class="text-primary-fixed hover:underline flex items-center space-x-0.5" href="#">
+<span>Lihat Detail &amp; Blokir CIDR</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Alert Card 2 (Amber) -->
+<div class="border-l-4 border-l-tertiary-fixed-dim bg-surface-container-lowest p-space-sm rounded-DEFAULT border-r border-t border-b border-outline-variant/30 hover:border-outline-variant/60 transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-tertiary-fixed-dim font-bold uppercase tracking-wider">SEDANG • CACHE POISONING</span>
+<span class="text-outline font-mono-sm text-[10px]">4 menit lalu</span>
+</div>
+<div class="font-mono-md text-mono-md font-semibold text-on-surface mt-1">Cache Poisoning DoS Attempt</div>
+<div class="font-mono-sm text-mono-sm text-outline mt-0.5">
+              IP: <span class="text-on-surface-variant">45.154.255.89</span> · Override Header <code class="text-on-surface">X-Host</code>
+</div>
+<div class="mt-2 pt-1 border-t border-outline-variant/20 flex items-center justify-between font-mono-sm text-[11px]">
+<span class="text-outline">Target: /static/theme.css</span>
+<a class="text-primary-fixed hover:underline flex items-center space-x-0.5" href="#">
+<span>Lihat Detail &amp; Purge Cache</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Alert Card 3 (Gray) -->
+<div class="border-l-4 border-l-outline bg-surface-container-lowest p-space-sm rounded-DEFAULT border-r border-t border-b border-outline-variant/30 hover:border-outline-variant/60 transition-colors">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline font-bold uppercase tracking-wider">INFO • HEX ANOMALI</span>
+<span class="text-outline font-mono-sm text-[10px]">9 menit lalu</span>
+</div>
+<div class="font-mono-md text-mono-md font-semibold text-on-surface mt-1">Anomali User-Agent Hex Escaped</div>
+<div class="font-mono-sm text-mono-sm text-outline mt-0.5">
+              IP: <span class="text-on-surface-variant">194.26.29.112</span> · <code class="text-on-surface">\x90\x90\x90\xeb</code>
+</div>
+<div class="mt-2 pt-1 border-t border-outline-variant/20 flex items-center justify-between font-mono-sm text-[11px]">
+<span class="text-outline">NOP Sled Pattern Detected</span>
+<a class="text-on-surface-variant hover:text-on-surface hover:underline flex items-center space-x-0.5" href="#">
+<span>Review Log</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<button class="w-full mt-2 py-1.5 bg-surface-container hover:bg-surface-container-high border border-outline-variant/40 rounded-DEFAULT text-on-surface font-mono-sm text-mono-sm transition-colors text-center">
+          Buka Semua Riwayat Peringatan (24 Jam)
+        </button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  let isPaused = false;
+  function togglePause() {
+    isPaused = !isPaused;
+    const btn = document.getElementById('pauseToggleBtn');
+    const label = document.getElementById('pauseLabel');
+    const icon = document.getElementById('pauseIcon');
+    
+    if (isPaused) {
+      label.innerText = 'Lanjutkan Pemantauan';
+      icon.innerText = 'play_arrow';
+      btn.classList.add('bg-primary-container', 'text-on-primary-container');
+      btn.classList.remove('bg-surface-container', 'text-on-surface');
+    } else {
+      label.innerText = 'Jeda Pemantauan';
+      icon.innerText = 'pause';
+      btn.classList.remove('bg-primary-container', 'text-on-primary-container');
+      btn.classList.add('bg-surface-container', 'text-on-surface');
+    }
+  }
+</script></main></div></body></html>

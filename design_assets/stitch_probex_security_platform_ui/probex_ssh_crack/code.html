@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"primary-fixed-dim":"#afd505","surface-variant":"#343531","inverse-surface":"#e4e2dd","on-secondary-fixed-variant":"#92011a","surface-container":"#1f201d","outline-variant":"#454934","error":"#ffb4ab","secondary":"#ffb3b0","on-error":"#690005","on-tertiary":"#432c00","on-primary-fixed":"#171e00","secondary-container":"#92011a","on-error-container":"#ffdad6","on-primary-fixed-variant":"#3d4c00","primary-fixed":"#caf233","inverse-on-surface":"#30312d","on-tertiary-fixed-variant":"#604100","surface-container-high":"#2a2a27","tertiary":"#fffcff","tertiary-fixed-dim":"#ffba3e","on-secondary-fixed":"#410006","surface-container-low":"#1b1c19","surface":"#131411","surface-dim":"#131411","on-primary":"#293500","secondary-fixed":"#ffdad8","on-tertiary-fixed":"#281900","secondary-fixed-dim":"#ffb3b0","on-surface-variant":"#c5c9ae","surface-tint":"#afd505","on-tertiary-container":"#855b00","inverse-primary":"#526600","on-primary-container":"#566b00","on-secondary-container":"#ff9996","on-surface":"#e4e2dd","tertiary-fixed":"#ffdeae","primary-container":"#c8f031","on-secondary":"#68000f","surface-bright":"#393936","background":"#131411","surface-container-lowest":"#0e0f0c","surface-container-highest":"#343531","outline":"#8f937a","primary":"#fdffe8","tertiary-container":"#ffdba7"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","margin":"1rem","space-xl":"1.5rem","margin-desktop":"2rem","space-md":"0.75rem","space-xs":"0.25rem","gutter-desktop":"1.5rem","space-lg":"1rem"},"fontFamily":{"mono-lg":["JetBrains Mono"],"body-lg":["Geist"],"mono-md":["JetBrains Mono"],"mono-sm":["JetBrains Mono"],"body-sm":["Geist"],"body-md":["Geist"],"headline-xl-mobile":["Geist"],"headline-md":["Geist"],"label-caps":["JetBrains Mono"],"headline-xl":["Geist"],"headline-lg":["Geist"]},"fontSize":{"mono-lg":["14px",{"lineHeight":"20px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-lg":["15px",{"lineHeight":"22px","letterSpacing":"0em","fontWeight":"400"}],"mono-md":["12px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"mono-sm":["11px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"400"}],"body-sm":["12px",{"lineHeight":"18px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["13px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["18px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"500"}],"label-caps":["10px",{"lineHeight":"14px","letterSpacing":"0.08em","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.03em","fontWeight":"600"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}]}}}}</script></head><body class="bg-surface-container-lowest font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen"><aside class="fixed left-0 top-0 h-full w-[72px] bg-surface-container-lowest border-r border-[#2A2C26] z-50 flex flex-col items-center justify-between py-space-md select-none"><div class="w-full flex flex-col items-center"><div class="w-full flex flex-col items-center pb-space-md mb-space-xs border-b border-[#2A2C26]"><div class="h-7 w-7 rounded-DEFAULT bg-surface-container-high border border-outline-variant/40 flex items-center justify-center text-primary-container font-mono-sm font-semibold tracking-tighter shadow-inner"><span class="material-symbols-outlined text-[18px]">terminal</span></div><span class="font-label-caps text-label-caps tracking-widest text-primary-container mt-1">PROBEX</span></div><nav class="w-full flex flex-col space-y-space-xs" data-active-classes="text-primary-container relative before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-[3px] before:bg-primary-container bg-surface-container-low"><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="pemindai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">radar</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pemindai</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="injeksi" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">vaccines</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Injeksi</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="ssh-crack" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">vpn_key</span><span class="font-label-caps text-label-caps tracking-tight mt-1">SSH Crack</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="analisis-ai" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">memory</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Analisis AI</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="pengaturan-api" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">tune</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Pengaturan</span></a><a class="w-full flex flex-col items-center justify-center py-space-sm text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors group" data-path="monitor-poisoning" href="#"><span class="material-symbols-outlined text-[20px] transition-transform group-hover:scale-105">shield_with_heart</span><span class="font-label-caps text-label-caps tracking-tight mt-1">Monitor</span></a></nav></div><div class="w-full flex flex-col items-center pt-space-sm border-t border-[#2A2C26]"><button class="w-10 h-10 flex items-center justify-center text-outline hover:text-on-surface hover:bg-surface-container transition-colors rounded-DEFAULT mb-space-xs" title="Terminal Konsol"><span class="material-symbols-outlined text-[18px]">code</span></button><div class="font-mono-sm text-mono-sm text-outline-variant">v1.4</div></div></aside><div class="pl-[72px] min-h-screen flex flex-col"><header class="fixed top-0 left-[72px] right-0 h-14 bg-surface-container-lowest/95 backdrop-blur-md border-b border-[#2A2C26] z-40 flex items-center justify-between px-gutter-desktop"><div class="flex items-center space-x-space-md"><div class="flex items-center space-x-space-xs font-mono-sm text-mono-sm text-outline"><span class="text-on-surface-variant">PROBEX</span><span class="text-outline-variant">/</span><span class="text-primary font-medium tracking-tight uppercase">INSTRUMEN INSPEKSI</span></div></div><div class="flex items-center space-x-space-lg"><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-[#2A2C26] rounded-DEFAULT"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span></span><span class="font-mono-sm text-mono-sm text-on-surface uppercase">Target: Siap</span></div><div class="flex items-center space-x-space-xs px-space-sm py-1 bg-surface-container border border-[#2A2C26] rounded-DEFAULT font-mono-sm text-mono-sm"><span class="text-outline">RTT:</span><span class="text-primary-fixed">24ms</span></div><div class="w-8 h-8 rounded-full bg-surface-container-high border border-[#2A2C26] flex items-center justify-center text-primary-container"><span class="material-symbols-outlined text-[18px]">person</span></div></div></header><main class="relative pt-14 flex-1 bg-surface-container-lowest w-full px-gutter-desktop py-gutter"><div class="flex flex-col w-full space-y-space-lg">
+<!-- TOP AUTHORIZATION & INSTRUMENT STATUS BANNER -->
+<div class="w-full bg-surface-container-low p-space-md flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md relative overflow-hidden">
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary-container"></div>
+<div class="flex items-center space-x-space-md">
+<label class="flex items-center space-x-space-sm cursor-pointer select-none">
+<input checked="" class="sr-only peer" id="auth-consent" type="checkbox"/>
+<div class="w-4 h-4 bg-surface-container-lowest peer-checked:bg-primary-container flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-[12px] text-on-primary-container opacity-0 peer-checked:opacity-100 font-bold">check</span>
+</div>
+<span class="font-mono-md text-mono-md text-on-surface">
+          Saya memiliki izin tertulis formal untuk menguji kredensial pada target ini.
+        </span>
+</label>
+<span class="font-label-caps text-label-caps text-outline bg-surface-container-highest px-space-xs py-0.5">COMPLIANCE: RFC-2828</span>
+</div>
+<div class="flex items-center space-x-space-md shrink-0">
+<div class="flex items-center space-x-space-xs bg-surface-container-lowest px-space-md py-1">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary-container"></span>
+</span>
+<span class="font-mono-sm text-mono-sm text-primary-container uppercase tracking-wider">STATUS: MENJALANKAN PENGUJIAN</span>
+</div>
+<div class="flex items-center space-x-space-xs bg-surface-container-lowest px-space-sm py-1 font-mono-sm text-mono-sm text-on-surface-variant">
+<span class="text-outline">SOCKET LATENCY:</span>
+<span class="text-primary-fixed font-medium">18.4ms</span>
+</div>
+</div>
+</div>
+<!-- MAIN WORKSPACE: TWO-COLUMN INSTRUMENT GRID -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg w-full">
+<!-- LEFT COLUMN: TARGET CONFIGURATION & DEFENSE CONTROLS (~38% -> 5 cols) -->
+<div class="lg:col-span-5 flex flex-col space-y-space-lg">
+<!-- TARGET & DICTIONARY MODULE -->
+<div class="bg-surface-container-low p-space-md relative flex flex-col space-y-space-md">
+<!-- Reticle Crosshairs -->
+<span class="absolute top-1 left-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<span class="absolute top-1 right-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container">dns</span>
+<h2 class="font-mono-md text-mono-md text-on-surface uppercase tracking-wider font-semibold">PARAMETER TARGET &amp; WORDLIST</h2>
+</div>
+<span class="font-label-caps text-label-caps text-outline">MOD_ID: 0xSSH_BRUTE</span>
+</div>
+<!-- HOST & PORT ROW -->
+<div class="grid grid-cols-3 gap-space-sm">
+<div class="col-span-2 flex flex-col space-y-1">
+<span class="font-label-caps text-label-caps text-outline uppercase">Host / Alamat IP Target</span>
+<div class="relative flex items-center">
+<span class="absolute left-2.5 font-mono-sm text-mono-sm text-outline select-none">ip://</span>
+<input class="w-full bg-surface-container-lowest text-on-surface font-mono-md text-mono-md pl-12 pr-3 py-1.5 focus:outline-none focus:bg-surface-container-high transition-colors" type="text" value="192.168.1.105"/>
+</div>
+</div>
+<div class="col-span-1 flex flex-col space-y-1">
+<span class="font-label-caps text-label-caps text-outline uppercase">Port</span>
+<div class="flex items-center">
+<input class="w-full bg-surface-container-lowest text-on-surface font-mono-md text-mono-md px-3 py-1.5 focus:outline-none focus:bg-surface-container-high transition-colors" type="text" value="22"/>
+</div>
+</div>
+</div>
+<!-- FINGERPRINT CHIP -->
+<div class="flex items-center justify-between bg-surface-container-lowest px-space-sm py-1.5">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[14px] text-outline">fingerprint</span>
+<span class="font-label-caps text-label-caps text-outline">PROBED BANNER:</span>
+<span class="font-mono-sm text-mono-sm text-on-surface">SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6</span>
+</div>
+<span class="font-label-caps text-label-caps text-primary-container bg-surface-container-high px-1">STABLE</span>
+</div>
+<!-- USERNAME SELECTION -->
+<div class="flex flex-col space-y-1.5 pt-space-xs">
+<span class="font-label-caps text-label-caps text-outline uppercase">Strategi Akun (Username)</span>
+<div class="grid grid-cols-2 gap-space-xs bg-surface-container-lowest p-0.5">
+<button class="font-mono-sm text-mono-sm py-1 bg-surface-container-high text-on-surface font-medium text-center">Username Tunggal</button>
+<button class="font-mono-sm text-mono-sm py-1 text-outline hover:text-on-surface text-center transition-colors">Daftar Akun (Multi)</button>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest px-space-sm py-1.5">
+<div class="flex items-center space-x-space-xs">
+<span class="font-label-caps text-label-caps text-outline">USER:</span>
+<span class="font-mono-md text-mono-md text-primary font-medium">root</span>
+</div>
+<div class="flex items-center space-x-space-xs bg-surface-container-high px-space-xs py-0.5">
+<span class="material-symbols-outlined text-[12px] text-outline">folder_shared</span>
+<span class="font-mono-sm text-mono-sm text-on-surface-variant">daftar_admin.txt (14 akun)</span>
+</div>
+</div>
+</div>
+<!-- WORDLIST SELECTOR -->
+<div class="flex flex-col space-y-1.5 pt-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Daftar Kata Sandi (Wordlist)</span>
+<span class="font-mono-sm text-mono-sm text-outline-variant">SHA256: 8f9a...3c21</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest p-space-sm">
+<div class="flex items-center space-x-space-sm">
+<div class="w-7 h-7 bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[16px]">description</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface font-semibold">rockyou-top50k.txt</span>
+<span class="font-mono-sm text-[10px] text-outline">50,000 entri · 412.8 KB</span>
+</div>
+</div>
+<button class="font-mono-sm text-mono-sm px-space-sm py-1 bg-surface-container-high hover:bg-surface-container-highest text-on-surface-variant hover:text-on-surface transition-colors">
+              Ganti File
+            </button>
+</div>
+</div>
+<!-- THREAD / RATE CONTROL -->
+<div class="flex flex-col space-y-1.5 pt-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-caps text-label-caps text-outline uppercase">Kecepatan Eksekusi (Concurrency)</span>
+<span class="font-mono-sm text-mono-sm text-primary-container">SEDANG (10 req/s)</span>
+</div>
+<div class="grid grid-cols-3 gap-space-xs bg-surface-container-lowest p-0.5">
+<button class="font-mono-sm text-mono-sm py-1 text-outline hover:text-on-surface text-center">Pelan (2/s)</button>
+<button class="font-mono-sm text-mono-sm py-1 bg-primary-container text-on-primary-container font-semibold text-center">Sedang (10/s)</button>
+<button class="font-mono-sm text-mono-sm py-1 text-outline hover:text-on-surface text-center">Cepat (50/s)</button>
+</div>
+<span class="font-mono-sm text-[10px] text-outline-variant leading-tight">
+            * Peringatan: Kecepatan di atas 25 req/s berisiko memicu fail2ban, iptables drop, atau socket reset.
+          </span>
+</div>
+</div>
+<!-- SAFETY & DEFENSE CONTROLS PANEL -->
+<div class="bg-surface-container-low p-space-md relative flex flex-col space-y-space-md">
+<span class="absolute top-1 left-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<span class="absolute top-1 right-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<div class="flex items-center space-x-space-xs pb-space-xs">
+<span class="material-symbols-outlined text-[16px] text-outline">verified_user</span>
+<h2 class="font-mono-md text-mono-md text-on-surface uppercase tracking-wider font-semibold">KONTROL KESELAMATAN &amp; DEFENSE</h2>
+</div>
+<!-- RATE LIMIT STEPPER -->
+<div class="flex items-center justify-between bg-surface-container-lowest p-space-sm">
+<div class="flex flex-col">
+<span class="font-mono-sm text-mono-sm text-on-surface font-medium">Batas percobaan per menit</span>
+<span class="font-mono-sm text-[10px] text-outline">Pencegahan ban subnet lokal</span>
+</div>
+<div class="flex items-center space-x-1">
+<button class="w-6 h-6 bg-surface-container-high text-on-surface flex items-center justify-center font-mono-sm hover:bg-surface-container-highest">-</button>
+<span class="w-12 text-center bg-surface-container font-mono-sm text-mono-sm text-primary-fixed py-0.5">120</span>
+<button class="w-6 h-6 bg-surface-container-high text-on-surface flex items-center justify-center font-mono-sm hover:bg-surface-container-highest">+</button>
+<span class="font-mono-sm text-[10px] text-outline ml-1">req/m</span>
+</div>
+</div>
+<!-- TOGGLE: STOP ON DISCOVERY -->
+<label class="flex items-center justify-between bg-surface-container-lowest p-space-sm cursor-pointer select-none">
+<div class="flex flex-col pr-space-md">
+<span class="font-mono-sm text-mono-sm text-on-surface font-medium">Hentikan setelah kredensial ditemukan</span>
+<span class="font-mono-sm text-[10px] text-outline">Otomatis terminasi worker bila payload autentikasi valid</span>
+</div>
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-8 h-4 bg-surface-container-highest peer-checked:bg-primary-container relative transition-colors">
+<div class="w-3 h-3 bg-surface-container-lowest absolute top-0.5 left-0.5 peer-checked:left-4.5 peer-checked:bg-on-primary-container transition-all"></div>
+</div>
+</label>
+<!-- TOGGLE: STOP ON LOCKOUT -->
+<label class="flex items-center justify-between bg-surface-container-lowest p-space-sm cursor-pointer select-none">
+<div class="flex flex-col pr-space-md">
+<span class="font-mono-sm text-mono-sm text-on-surface font-medium">Hentikan jika akun terdeteksi terkunci</span>
+<span class="font-mono-sm text-[10px] text-outline">Deteksi respons PAM code 7 / SSH2_MSG_DISCONNECT</span>
+</div>
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-8 h-4 bg-surface-container-highest peer-checked:bg-primary-container relative transition-colors">
+<div class="w-3 h-3 bg-surface-container-lowest absolute top-0.5 left-0.5 peer-checked:left-4.5 peer-checked:bg-on-primary-container transition-all"></div>
+</div>
+</label>
+<!-- ACTION BUTTONS -->
+<div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+<button class="flex items-center justify-center space-x-space-xs bg-primary-container hover:bg-primary-fixed text-on-primary-container font-mono-sm text-mono-sm py-2 px-space-sm uppercase tracking-wider font-semibold transition-colors">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+<span>Mulai Uji</span>
+</button>
+<button class="flex items-center justify-center space-x-space-xs bg-surface-container-lowest hover:bg-secondary-container/20 text-secondary hover:text-error font-mono-sm text-mono-sm py-2 px-space-sm uppercase tracking-wider font-medium transition-colors">
+<span class="material-symbols-outlined text-[16px]">stop_circle</span>
+<span>Hentikan Sesi</span>
+</button>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: TELEMETRY, DISCOVERED CREDENTIAL & REAL-TIME LOG STREAM (~62% -> 7 cols) -->
+<div class="lg:col-span-7 flex flex-col space-y-space-lg">
+<!-- TELEMETRY & PROGRESS MODULE -->
+<div class="bg-surface-container-low p-space-md relative flex flex-col space-y-space-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs font-mono-sm text-mono-sm">
+<div class="flex items-center space-x-space-sm">
+<span class="text-on-surface font-semibold">1,204 / 50,000</span>
+<span class="text-outline">kombinasi dicoba</span>
+<span class="text-primary-container bg-surface-container-highest px-1.5 py-0.2 font-mono-sm font-semibold">2.4%</span>
+</div>
+<div class="flex items-center space-x-space-xs text-on-surface-variant">
+<span class="text-outline">LAJU:</span>
+<span class="text-primary-fixed">10.2 req/dtk</span>
+<span class="text-outline-variant">·</span>
+<span class="text-outline">SISA:</span>
+<span>01:21:18</span>
+</div>
+</div>
+<!-- LINEAR ACID LIME PROGRESS TRACK -->
+<div class="w-full h-1 bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container transition-all duration-300" style="width: 2.4%"></div>
+</div>
+<!-- TELEMETRY MINI BADGES -->
+<div class="grid grid-cols-4 gap-space-xs pt-1">
+<div class="bg-surface-container-lowest p-space-xs flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">WORKERS AKTIF</span>
+<span class="font-mono-md text-mono-md text-on-surface">4 Threads</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">GAGAL AUTH</span>
+<span class="font-mono-md text-mono-md text-secondary">1,201</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">TERKUNCI</span>
+<span class="font-mono-md text-mono-md text-tertiary-fixed-dim">2</span>
+</div>
+<div class="bg-surface-container-lowest p-space-xs flex flex-col">
+<span class="font-label-caps text-label-caps text-outline">KREDENSIAL VALID</span>
+<span class="font-mono-md text-mono-md text-primary-container font-semibold">1</span>
+</div>
+</div>
+</div>
+<!-- CRITICAL RESULT: DISCOVERED CREDENTIAL CARD (CALM & TECHNICAL) -->
+<div class="bg-surface-container-low p-space-md relative flex flex-col space-y-space-md shadow-sm">
+<!-- 2px Precision Accent Line on Left -->
+<div class="absolute left-0 top-0 bottom-0 w-[2px] bg-primary-container"></div>
+<span class="absolute top-1 right-2 font-mono-sm text-[10px] text-outline opacity-40 select-none">+ AUTH_CONFIRMED</span>
+<!-- Header -->
+<div class="flex items-center justify-between">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[18px] text-primary-container">key</span>
+<h3 class="font-mono-md text-mono-md text-on-surface uppercase tracking-wider font-semibold">KREDENSIAL DITEMUKAN</h3>
+<span class="font-mono-sm text-mono-sm text-outline-variant ml-2">14:08:12 WIB</span>
+</div>
+<span class="font-mono-sm text-mono-sm text-primary-container bg-surface-container-lowest px-2 py-0.5 font-semibold tracking-wider">
+            VALID AUTH
+          </span>
+</div>
+<!-- Technical Findings Data Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-xs bg-surface-container-lowest p-space-sm">
+<div class="flex items-center justify-between p-1.5 bg-surface-container-low">
+<span class="font-mono-sm text-mono-sm text-outline">TARGET</span>
+<span class="font-mono-sm text-mono-sm text-on-surface font-medium select-all">192.168.1.105:22</span>
+</div>
+<div class="flex items-center justify-between p-1.5 bg-surface-container-low">
+<span class="font-mono-sm text-mono-sm text-outline">METODE AUTENTIKASI</span>
+<span class="font-mono-sm text-mono-sm text-on-surface">password (pam_unix)</span>
+</div>
+<div class="flex items-center justify-between p-1.5 bg-surface-container-low">
+<span class="font-mono-sm text-mono-sm text-outline">USERNAME IDENTIFIED</span>
+<span class="font-mono-sm text-mono-sm text-primary font-semibold select-all">admin_deploy</span>
+</div>
+<div class="flex items-center justify-between p-1.5 bg-surface-container-low">
+<span class="font-mono-sm text-mono-sm text-outline">LATENSI VERIFIKASI</span>
+<span class="font-mono-sm text-mono-sm text-primary-fixed">18ms</span>
+</div>
+<!-- PASSWORD REVEAL ROW -->
+<div class="md:col-span-2 flex items-center justify-between p-1.5 bg-surface-container-low">
+<span class="font-mono-sm text-mono-sm text-outline">KATA SANDI AKTUAL</span>
+<div class="flex items-center space-x-space-sm">
+<span class="font-mono-md text-mono-md text-primary-container font-semibold tracking-wide" id="pwd-display">••••••••••••</span>
+<button class="text-outline hover:text-on-surface transition-colors p-1 flex items-center" id="toggle-pwd-btn" title="Buka/Tutup Teks Sandi">
+<span class="material-symbols-outlined text-[16px]" id="toggle-pwd-icon">visibility</span>
+</button>
+</div>
+</div>
+</div>
+<!-- ACTIONS FOR FOUND CREDENTIAL -->
+<div class="flex flex-wrap items-center gap-space-xs pt-space-xs">
+<button class="flex items-center space-x-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-mono-sm text-mono-sm py-1.5 px-space-sm transition-colors" id="copy-cred-btn">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>Salin Kredensial</span>
+</button>
+<button class="flex items-center space-x-space-xs bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-mono-sm text-mono-sm py-1.5 px-space-sm transition-colors">
+<span class="material-symbols-outlined text-[14px]">description</span>
+<span>Kirim ke Laporan</span>
+</button>
+<button class="flex items-center space-x-space-xs bg-primary-container/10 hover:bg-primary-container/20 text-primary-container font-mono-sm text-mono-sm py-1.5 px-space-sm transition-colors ml-auto">
+<span class="material-symbols-outlined text-[14px]">terminal</span>
+<span>Uji Akses Shell (SSH)</span>
+</button>
+</div>
+</div>
+<!-- LIVE CONSOLE LOG STREAM -->
+<div class="bg-surface-container-low p-space-md relative flex flex-col space-y-space-sm">
+<span class="absolute top-1 left-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<span class="absolute top-1 right-1 font-mono-sm text-[10px] text-outline opacity-40 select-none">+</span>
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[16px] text-outline">receipt_long</span>
+<h3 class="font-mono-md text-mono-md text-on-surface uppercase tracking-wider font-semibold">ALIRAN LOG PENGUJIAN REAL-TIME</h3>
+</div>
+<div class="flex items-center space-x-space-sm font-mono-sm text-[11px] text-outline">
+<span class="flex items-center space-x-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+<span>Auto-scroll: ON</span>
+</span>
+<span class="text-outline-variant">·</span>
+<span>Buffer: 250 baris</span>
+</div>
+</div>
+<!-- TERMINAL TABLE -->
+<div class="w-full overflow-x-auto bg-surface-container-lowest">
+<table class="w-full text-left font-mono-sm text-mono-sm">
+<thead class="bg-surface-container-high text-outline font-label-caps text-label-caps">
+<tr>
+<th class="py-1.5 px-space-sm font-semibold">WAKTU</th>
+<th class="py-1.5 px-space-sm font-semibold">USER</th>
+<th class="py-1.5 px-space-sm font-semibold">PASSWORD TERUJI</th>
+<th class="py-1.5 px-space-sm font-semibold">STATUS RESPON</th>
+<th class="py-1.5 px-space-sm text-right font-semibold">LATENSI</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container" id="stream-rows">
+<!-- ROW 1: SUCCESS -->
+<tr class="bg-primary-container/5 hover:bg-primary-container/10 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:12.441</td>
+<td class="py-1.5 px-space-sm text-primary font-medium">admin_deploy</td>
+<td class="py-1.5 px-space-sm text-primary-container font-semibold">Spring2024!#x</td>
+<td class="py-1.5 px-space-sm">
+<span class="bg-primary-container/20 text-primary-container font-mono-sm px-1 py-0.2 font-semibold">BERHASIL</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-primary-fixed">18ms</td>
+</tr>
+<!-- ROW 2: FAILED -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:11.902</td>
+<td class="py-1.5 px-space-sm text-on-surface">admin</td>
+<td class="py-1.5 px-space-sm text-outline font-mono-sm">P@ssw0rd2023</td>
+<td class="py-1.5 px-space-sm">
+<span class="text-secondary/80 font-mono-sm">GAGAL (code 51)</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-outline">22ms</td>
+</tr>
+<!-- ROW 3: LOCKED -->
+<tr class="bg-secondary-container/5 hover:bg-secondary-container/10 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:11.310</td>
+<td class="py-1.5 px-space-sm text-on-surface">root</td>
+<td class="py-1.5 px-space-sm text-outline font-mono-sm">12345678</td>
+<td class="py-1.5 px-space-sm">
+<span class="bg-secondary-container/30 text-tertiary-fixed-dim font-mono-sm px-1 py-0.2">TERKUNCI (PAM 7)</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-tertiary-fixed-dim">41ms</td>
+</tr>
+<!-- ROW 4: FAILED -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:10.884</td>
+<td class="py-1.5 px-space-sm text-on-surface">root</td>
+<td class="py-1.5 px-space-sm text-outline font-mono-sm">shadow123</td>
+<td class="py-1.5 px-space-sm">
+<span class="text-secondary/80 font-mono-sm">GAGAL (code 51)</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-outline">19ms</td>
+</tr>
+<!-- ROW 5: TIMEOUT -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:10.220</td>
+<td class="py-1.5 px-space-sm text-on-surface">guest</td>
+<td class="py-1.5 px-space-sm text-outline font-mono-sm">guest_temp</td>
+<td class="py-1.5 px-space-sm">
+<span class="text-outline font-mono-sm">TIMEOUT (drop)</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-outline">1200ms</td>
+</tr>
+<!-- ROW 6: FAILED -->
+<tr class="hover:bg-surface-container-high/40 transition-colors">
+<td class="py-1.5 px-space-sm text-outline">14:08:09.771</td>
+<td class="py-1.5 px-space-sm text-on-surface">admin</td>
+<td class="py-1.5 px-space-sm text-outline font-mono-sm">welcome1</td>
+<td class="py-1.5 px-space-sm">
+<span class="text-secondary/80 font-mono-sm">GAGAL (code 51)</span>
+</td>
+<td class="py-1.5 px-space-sm text-right text-outline">24ms</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- FOOTER DIAGNOSTIC BAR -->
+<div class="flex items-center justify-between pt-space-xs font-mono-sm text-[11px] text-outline">
+<div class="flex items-center space-x-space-xs">
+<span class="material-symbols-outlined text-[13px] text-primary-container">sync</span>
+<span>Worker pipeline #2 idle · Menunggu respons batch 1205-1215</span>
+</div>
+<button class="hover:text-on-surface transition-colors flex items-center space-x-1">
+<span class="material-symbols-outlined text-[13px]">cleaning_services</span>
+<span>Bersihkan Buffer</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- INLINE CLIENT MICRO-INTERACTIONS -->
+<script>
+    (function initSSHCrackModule() {
+      const pwdDisplay = document.getElementById('pwd-display');
+      const toggleBtn = document.getElementById('toggle-pwd-btn');
+      const toggleIcon = document.getElementById('toggle-pwd-icon');
+      const copyBtn = document.getElementById('copy-cred-btn');
+      
+      const realPwd = "Spring2024!#x";
+      const maskedPwd = "••••••••••••";
+      let isRevealed = false;
+
+      if (toggleBtn && pwdDisplay && toggleIcon) {
+        toggleBtn.addEventListener('click', function() {
+          isRevealed = !isRevealed;
+          pwdDisplay.textContent = isRevealed ? realPwd : maskedPwd;
+          toggleIcon.textContent = isRevealed ? 'visibility_off' : 'visibility';
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function() {
+          const cred = "admin_deploy:" + realPwd;
+          navigator.clipboard.writeText(cred).then(() => {
+            const originalHTML = copyBtn.innerHTML;
+            copyBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]">done</span><span>Tersalin!</span>';
+            setTimeout(() => {
+              copyBtn.innerHTML = originalHTML;
+            }, 1800);
+          });
+        });
+      }
+    })();
+  </script>
+</div></main></div></body></html>
